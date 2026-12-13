@@ -1,0 +1,15 @@
+WordStep dictionary content v2 — 300 beginner words and expressions.
+Examples and Russian translations composed for this project; no commercial dictionary entries were copied.
+Dedicated to the public domain under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Common vocabulary was selected for everyday utility; no claim to a validated frequency ranking.
+Images are not generated. THINGSplus CC0 images are matched by concept and sense; a separate visual review page accompanies this release. Openverse candidates remain outside the application until manual approval.
+
+Reference for basic-vocabulary selection: C. K. Ogden's Basic English 850-word list,
+Simple English Wiktionary contributors:
+https://simple.wiktionary.org/wiki/Wiktionary:Basic_English_alphabetical_wordlist
+https://simple.wiktionary.org/w/index.php?title=Wiktionary:Basic_English_alphabetical_wordlist&action=history
+Source page text: Creative Commons Attribution-ShareAlike 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Consulted as a basic-vocabulary reference; original definitions and examples were not reproduced.
+The prototype additionally includes everyday beginner words and expressions not in that list.
+No external frequency corpus has been imported in stages 1–2; priority means teaching order, not measured rank.

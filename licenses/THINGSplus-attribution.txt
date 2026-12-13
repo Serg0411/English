@@ -1,0 +1,13 @@
+THINGSplus CC0 photographs
+Source repository: https://osf.io/jum2f/
+Archive: images_THINGSplus-CC0.zip — https://osf.io/download/wb36u/
+Archive SHA-256: ed86912f6848ac5cf8b405a727f875295cc081cdd64271e80ae4d607b7d447e3
+Images in this archive: CC0, according to the official repository LICENSE.
+https://creativecommons.org/publicdomain/zero/1.0/
+The original non-CC0 THINGS image archive is not used.
+Concept metadata: CC BY as stated in the repository LICENSE (version not specified).
+Metadata is used to distinguish concepts and WordNet senses; no COCA frequency tables are redistributed.
+Citation: Stoinski, L.M., Perkuhn, J. & Hebart, M.N. THINGSplus: New norms and metadata for the THINGS database of 1854 object concepts and 26,107 natural object images. Behavior Research Methods 56, 1583–1603 (2024). https://doi.org/10.3758/s13428-023-02110-8
+Concept database: Hebart et al. (2019), PLOS ONE 14(10):e0223792. https://doi.org/10.1371/journal.pone.0223792
+Individual original photographers are not identified in this archive; dataset curators are credited as curators, not as photographers.
+Matching is automatic using explicit senses or unambiguous exact labels. A separate local review page is supplied for human visual checking.

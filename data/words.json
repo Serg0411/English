@@ -1,0 +1,7403 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "id": "apple_noun_01",
+      "word": "apple",
+      "translation": "яблоко",
+      "acceptedEnglish": [
+        "apple"
+      ],
+      "acceptedRussian": [
+        "яблоко"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 1,
+      "example": "I eat an apple every day.",
+      "exampleTranslation": "Я ем яблоко каждый день.",
+      "cloze": {
+        "sentence": "I eat an _____ every day.",
+        "acceptedAnswers": [
+          "apple"
+        ]
+      },
+      "imageQuery": "apple single object photograph",
+      "image": "images/apple_noun_01.webp"
+    },
+    {
+      "id": "water_noun_01",
+      "word": "water",
+      "translation": "вода",
+      "acceptedEnglish": [
+        "water"
+      ],
+      "acceptedRussian": [
+        "вода"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 2,
+      "example": "I drink water.",
+      "exampleTranslation": "Я пью воду.",
+      "cloze": {
+        "sentence": "I drink _____.",
+        "acceptedAnswers": [
+          "water"
+        ]
+      },
+      "imageQuery": "water single object photograph"
+    },
+    {
+      "id": "bread_noun_01",
+      "word": "bread",
+      "translation": "хлеб",
+      "acceptedEnglish": [
+        "bread"
+      ],
+      "acceptedRussian": [
+        "хлеб"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 3,
+      "example": "We have bread for breakfast.",
+      "exampleTranslation": "Мы едим хлеб на завтрак.",
+      "cloze": {
+        "sentence": "We have _____ for breakfast.",
+        "acceptedAnswers": [
+          "bread"
+        ]
+      },
+      "imageQuery": "bread single object photograph",
+      "image": "images/bread_noun_01.webp"
+    },
+    {
+      "id": "milk_noun_01",
+      "word": "milk",
+      "translation": "молоко",
+      "acceptedEnglish": [
+        "milk"
+      ],
+      "acceptedRussian": [
+        "молоко"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 4,
+      "example": "There is milk in the glass.",
+      "exampleTranslation": "В стакане молоко.",
+      "cloze": {
+        "sentence": "There is _____ in the glass.",
+        "acceptedAnswers": [
+          "milk"
+        ]
+      },
+      "imageQuery": "milk single object photograph",
+      "image": "images/milk_noun_01.webp"
+    },
+    {
+      "id": "tea_noun_01",
+      "word": "tea",
+      "translation": "чай",
+      "acceptedEnglish": [
+        "tea"
+      ],
+      "acceptedRussian": [
+        "чай"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 5,
+      "example": "Would you like some tea?",
+      "exampleTranslation": "Хотите чаю?",
+      "cloze": {
+        "sentence": "Would you like some _____?",
+        "acceptedAnswers": [
+          "tea"
+        ]
+      },
+      "imageQuery": "tea single object photograph",
+      "image": "images/tea_noun_01.webp"
+    },
+    {
+      "id": "egg_noun_01",
+      "word": "egg",
+      "translation": "яйцо",
+      "acceptedEnglish": [
+        "egg"
+      ],
+      "acceptedRussian": [
+        "яйцо"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 6,
+      "example": "I need one egg.",
+      "exampleTranslation": "Мне нужно одно яйцо.",
+      "cloze": {
+        "sentence": "I need one _____.",
+        "acceptedAnswers": [
+          "egg"
+        ]
+      },
+      "imageQuery": "egg single object photograph",
+      "image": "images/egg_noun_01.webp"
+    },
+    {
+      "id": "cheese_noun_01",
+      "word": "cheese",
+      "translation": "сыр",
+      "acceptedEnglish": [
+        "cheese"
+      ],
+      "acceptedRussian": [
+        "сыр"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 7,
+      "example": "I like cheese.",
+      "exampleTranslation": "Мне нравится сыр.",
+      "cloze": {
+        "sentence": "I like _____.",
+        "acceptedAnswers": [
+          "cheese"
+        ]
+      },
+      "imageQuery": "cheese single object photograph",
+      "image": "images/cheese_noun_01.webp"
+    },
+    {
+      "id": "rice_noun_01",
+      "word": "rice",
+      "translation": "рис",
+      "acceptedEnglish": [
+        "rice"
+      ],
+      "acceptedRussian": [
+        "рис"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 8,
+      "example": "We eat rice for dinner.",
+      "exampleTranslation": "Мы едим рис на ужин.",
+      "cloze": {
+        "sentence": "We eat _____ for dinner.",
+        "acceptedAnswers": [
+          "rice"
+        ]
+      },
+      "imageQuery": "rice single object photograph",
+      "image": "images/rice_noun_01.webp"
+    },
+    {
+      "id": "banana_noun_01",
+      "word": "banana",
+      "translation": "банан",
+      "acceptedEnglish": [
+        "banana"
+      ],
+      "acceptedRussian": [
+        "банан"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 9,
+      "example": "This banana is yellow.",
+      "exampleTranslation": "Этот банан жёлтый.",
+      "cloze": {
+        "sentence": "This _____ is yellow.",
+        "acceptedAnswers": [
+          "banana"
+        ]
+      },
+      "imageQuery": "banana single object photograph",
+      "image": "images/banana_noun_01.webp"
+    },
+    {
+      "id": "coffee_noun_01",
+      "word": "coffee",
+      "translation": "кофе",
+      "acceptedEnglish": [
+        "coffee"
+      ],
+      "acceptedRussian": [
+        "кофе"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 10,
+      "example": "My dad drinks coffee.",
+      "exampleTranslation": "Мой папа пьёт кофе.",
+      "cloze": {
+        "sentence": "My dad drinks _____.",
+        "acceptedAnswers": [
+          "coffee"
+        ]
+      },
+      "imageQuery": "coffee single object photograph",
+      "image": "images/coffee_noun_01.webp"
+    },
+    {
+      "id": "house_noun_01",
+      "word": "house",
+      "translation": "дом",
+      "acceptedEnglish": [
+        "house"
+      ],
+      "acceptedRussian": [
+        "дом"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 11,
+      "example": "Our house is small.",
+      "exampleTranslation": "Наш дом маленький.",
+      "cloze": {
+        "sentence": "Our _____ is small.",
+        "acceptedAnswers": [
+          "house"
+        ]
+      },
+      "imageQuery": "house single object photograph"
+    },
+    {
+      "id": "room_noun_01",
+      "word": "room",
+      "translation": "комната",
+      "acceptedEnglish": [
+        "room"
+      ],
+      "acceptedRussian": [
+        "комната"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 12,
+      "example": "This is my room.",
+      "exampleTranslation": "Это моя комната.",
+      "cloze": {
+        "sentence": "This is my _____.",
+        "acceptedAnswers": [
+          "room"
+        ]
+      },
+      "imageQuery": "room single object photograph"
+    },
+    {
+      "id": "door_noun_01",
+      "word": "door",
+      "translation": "дверь",
+      "acceptedEnglish": [
+        "door"
+      ],
+      "acceptedRussian": [
+        "дверь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 13,
+      "example": "Please close the door.",
+      "exampleTranslation": "Пожалуйста, закрой дверь.",
+      "cloze": {
+        "sentence": "Please close the _____.",
+        "acceptedAnswers": [
+          "door"
+        ]
+      },
+      "imageQuery": "door single object photograph",
+      "image": "images/door_noun_01.webp"
+    },
+    {
+      "id": "window_noun_01",
+      "word": "window",
+      "translation": "окно",
+      "acceptedEnglish": [
+        "window"
+      ],
+      "acceptedRussian": [
+        "окно"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 14,
+      "example": "Please open the window.",
+      "exampleTranslation": "Пожалуйста, открой окно.",
+      "cloze": {
+        "sentence": "Please open the _____.",
+        "acceptedAnswers": [
+          "window"
+        ]
+      },
+      "imageQuery": "window single object photograph",
+      "image": "images/window_noun_01.webp"
+    },
+    {
+      "id": "table_noun_01",
+      "word": "table",
+      "translation": "стол",
+      "acceptedEnglish": [
+        "table"
+      ],
+      "acceptedRussian": [
+        "стол"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 15,
+      "example": "The book is on the table.",
+      "exampleTranslation": "Книга на столе.",
+      "cloze": {
+        "sentence": "The book is on the _____.",
+        "acceptedAnswers": [
+          "table"
+        ]
+      },
+      "imageQuery": "table single object photograph",
+      "image": "images/table_noun_01.webp"
+    },
+    {
+      "id": "chair_noun_01",
+      "word": "chair",
+      "translation": "стул",
+      "acceptedEnglish": [
+        "chair"
+      ],
+      "acceptedRussian": [
+        "стул"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 16,
+      "example": "Sit on this chair.",
+      "exampleTranslation": "Сядь на этот стул.",
+      "cloze": {
+        "sentence": "Sit on this _____.",
+        "acceptedAnswers": [
+          "chair"
+        ]
+      },
+      "imageQuery": "chair single object photograph",
+      "image": "images/chair_noun_01.webp"
+    },
+    {
+      "id": "bed_noun_01",
+      "word": "bed",
+      "translation": "кровать",
+      "acceptedEnglish": [
+        "bed"
+      ],
+      "acceptedRussian": [
+        "кровать"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 17,
+      "example": "The bed is next to the window.",
+      "exampleTranslation": "Кровать рядом с окном.",
+      "cloze": {
+        "sentence": "The _____ is next to the window.",
+        "acceptedAnswers": [
+          "bed"
+        ]
+      },
+      "imageQuery": "bed single object photograph",
+      "image": "images/bed_noun_01.webp"
+    },
+    {
+      "id": "mother_noun_01",
+      "word": "mother",
+      "translation": "мама",
+      "acceptedEnglish": [
+        "mother"
+      ],
+      "acceptedRussian": [
+        "мама",
+        "мать"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 18,
+      "example": "My mother is at home.",
+      "exampleTranslation": "Моя мама дома.",
+      "cloze": {
+        "sentence": "My _____ is at home.",
+        "acceptedAnswers": [
+          "mother"
+        ]
+      },
+      "imageQuery": "mother single object photograph"
+    },
+    {
+      "id": "father_noun_01",
+      "word": "father",
+      "translation": "папа",
+      "acceptedEnglish": [
+        "father"
+      ],
+      "acceptedRussian": [
+        "папа",
+        "отец"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 19,
+      "example": "My father is a teacher.",
+      "exampleTranslation": "Мой папа — учитель.",
+      "cloze": {
+        "sentence": "My _____ is a teacher.",
+        "acceptedAnswers": [
+          "father"
+        ]
+      },
+      "imageQuery": "father single object photograph"
+    },
+    {
+      "id": "friend_noun_01",
+      "word": "friend",
+      "translation": "друг",
+      "acceptedEnglish": [
+        "friend"
+      ],
+      "acceptedRussian": [
+        "друг"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 20,
+      "example": "This is my friend.",
+      "exampleTranslation": "Это мой друг.",
+      "cloze": {
+        "sentence": "This is my _____.",
+        "acceptedAnswers": [
+          "friend"
+        ]
+      },
+      "imageQuery": "friend single object photograph"
+    },
+    {
+      "id": "cat_noun_01",
+      "word": "cat",
+      "translation": "кошка",
+      "acceptedEnglish": [
+        "cat"
+      ],
+      "acceptedRussian": [
+        "кошка",
+        "кот"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 21,
+      "example": "The cat is on the bed.",
+      "exampleTranslation": "Кошка на кровати.",
+      "cloze": {
+        "sentence": "The _____ is on the bed.",
+        "acceptedAnswers": [
+          "cat"
+        ]
+      },
+      "imageQuery": "cat single object photograph",
+      "image": "images/cat_noun_01.webp"
+    },
+    {
+      "id": "dog_noun_01",
+      "word": "dog",
+      "translation": "собака",
+      "acceptedEnglish": [
+        "dog"
+      ],
+      "acceptedRussian": [
+        "собака"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 22,
+      "example": "The dog is in the garden.",
+      "exampleTranslation": "Собака в саду.",
+      "cloze": {
+        "sentence": "The _____ is in the garden.",
+        "acceptedAnswers": [
+          "dog"
+        ]
+      },
+      "imageQuery": "dog single object photograph",
+      "image": "images/dog_noun_01.webp"
+    },
+    {
+      "id": "bird_noun_01",
+      "word": "bird",
+      "translation": "птица",
+      "acceptedEnglish": [
+        "bird"
+      ],
+      "acceptedRussian": [
+        "птица"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 23,
+      "example": "A bird is in the tree.",
+      "exampleTranslation": "На дереве птица.",
+      "cloze": {
+        "sentence": "A _____ is in the tree.",
+        "acceptedAnswers": [
+          "bird"
+        ]
+      },
+      "imageQuery": "bird single object photograph",
+      "image": "images/bird_noun_01.webp"
+    },
+    {
+      "id": "tree_noun_01",
+      "word": "tree",
+      "translation": "дерево",
+      "acceptedEnglish": [
+        "tree"
+      ],
+      "acceptedRussian": [
+        "дерево"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 24,
+      "example": "This tree is very tall.",
+      "exampleTranslation": "Это дерево очень высокое.",
+      "cloze": {
+        "sentence": "This _____ is very tall.",
+        "acceptedAnswers": [
+          "tree"
+        ]
+      },
+      "imageQuery": "tree single object photograph",
+      "image": "images/tree_noun_01.webp"
+    },
+    {
+      "id": "sun_noun_01",
+      "word": "sun",
+      "translation": "солнце",
+      "acceptedEnglish": [
+        "sun"
+      ],
+      "acceptedRussian": [
+        "солнце"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 25,
+      "example": "The sun is bright today.",
+      "exampleTranslation": "Сегодня яркое солнце.",
+      "cloze": {
+        "sentence": "The _____ is bright today.",
+        "acceptedAnswers": [
+          "sun"
+        ]
+      },
+      "imageQuery": "sun single object photograph"
+    },
+    {
+      "id": "rain_noun_01",
+      "word": "rain",
+      "translation": "дождь",
+      "acceptedEnglish": [
+        "rain"
+      ],
+      "acceptedRussian": [
+        "дождь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 26,
+      "example": "I can hear the rain.",
+      "exampleTranslation": "Я слышу дождь.",
+      "cloze": {
+        "sentence": "I can hear the _____.",
+        "acceptedAnswers": [
+          "rain"
+        ]
+      },
+      "imageQuery": "rain single object photograph"
+    },
+    {
+      "id": "flower_noun_01",
+      "word": "flower",
+      "translation": "цветок",
+      "acceptedEnglish": [
+        "flower"
+      ],
+      "acceptedRussian": [
+        "цветок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 27,
+      "example": "This flower is red.",
+      "exampleTranslation": "Этот цветок красный.",
+      "cloze": {
+        "sentence": "This _____ is red.",
+        "acceptedAnswers": [
+          "flower"
+        ]
+      },
+      "imageQuery": "flower single object photograph",
+      "image": "images/flower_noun_01.webp"
+    },
+    {
+      "id": "book_noun_01",
+      "word": "book",
+      "translation": "книга",
+      "acceptedEnglish": [
+        "book"
+      ],
+      "acceptedRussian": [
+        "книга"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 28,
+      "example": "I read a book every week.",
+      "exampleTranslation": "Я читаю книгу каждую неделю.",
+      "cloze": {
+        "sentence": "I read a _____ every week.",
+        "acceptedAnswers": [
+          "book"
+        ]
+      },
+      "imageQuery": "book single object photograph",
+      "image": "images/book_noun_01.webp"
+    },
+    {
+      "id": "pen_noun_01",
+      "word": "pen",
+      "translation": "ручка",
+      "acceptedEnglish": [
+        "pen"
+      ],
+      "acceptedRussian": [
+        "ручка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 29,
+      "example": "I write with a pen.",
+      "exampleTranslation": "Я пишу ручкой.",
+      "cloze": {
+        "sentence": "I write with a _____.",
+        "acceptedAnswers": [
+          "pen"
+        ]
+      },
+      "imageQuery": "pen single object photograph",
+      "image": "images/pen_noun_01.webp"
+    },
+    {
+      "id": "school_noun_01",
+      "word": "school",
+      "translation": "школа",
+      "acceptedEnglish": [
+        "school"
+      ],
+      "acceptedRussian": [
+        "школа"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 30,
+      "example": "My school is near my house.",
+      "exampleTranslation": "Моя школа рядом с моим домом.",
+      "cloze": {
+        "sentence": "My _____ is near my house.",
+        "acceptedAnswers": [
+          "school"
+        ]
+      },
+      "imageQuery": "school single object photograph"
+    },
+    {
+      "id": "teacher_noun_01",
+      "word": "teacher",
+      "translation": "учитель",
+      "acceptedEnglish": [
+        "teacher"
+      ],
+      "acceptedRussian": [
+        "учитель"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 31,
+      "example": "Our teacher is kind.",
+      "exampleTranslation": "Наш учитель добрый.",
+      "cloze": {
+        "sentence": "Our _____ is kind.",
+        "acceptedAnswers": [
+          "teacher"
+        ]
+      },
+      "imageQuery": "teacher single object photograph"
+    },
+    {
+      "id": "work_verb_01",
+      "word": "work",
+      "translation": "работать",
+      "acceptedEnglish": [
+        "work"
+      ],
+      "acceptedRussian": [
+        "работать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 32,
+      "example": "I work in a shop.",
+      "exampleTranslation": "Я работаю в магазине.",
+      "cloze": {
+        "sentence": "I _____ in a shop.",
+        "acceptedAnswers": [
+          "work"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "read_verb_01",
+      "word": "read",
+      "translation": "читать",
+      "acceptedEnglish": [
+        "read"
+      ],
+      "acceptedRussian": [
+        "читать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 33,
+      "example": "I read before bed.",
+      "exampleTranslation": "Я читаю перед сном.",
+      "cloze": {
+        "sentence": "I _____ before bed.",
+        "acceptedAnswers": [
+          "read"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "write_verb_01",
+      "word": "write",
+      "translation": "писать",
+      "acceptedEnglish": [
+        "write"
+      ],
+      "acceptedRussian": [
+        "писать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 34,
+      "example": "I write in my notebook.",
+      "exampleTranslation": "Я пишу в своей тетради.",
+      "cloze": {
+        "sentence": "I _____ in my notebook.",
+        "acceptedAnswers": [
+          "write"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "eat_verb_01",
+      "word": "eat",
+      "translation": "есть",
+      "acceptedEnglish": [
+        "eat"
+      ],
+      "acceptedRussian": [
+        "есть"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 35,
+      "example": "We eat at home.",
+      "exampleTranslation": "Мы едим дома.",
+      "cloze": {
+        "sentence": "We _____ at home.",
+        "acceptedAnswers": [
+          "eat"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "drink_verb_01",
+      "word": "drink",
+      "translation": "пить",
+      "acceptedEnglish": [
+        "drink"
+      ],
+      "acceptedRussian": [
+        "пить"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 36,
+      "example": "I drink tea in the morning.",
+      "exampleTranslation": "Утром я пью чай.",
+      "cloze": {
+        "sentence": "I _____ tea in the morning.",
+        "acceptedAnswers": [
+          "drink"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "walk_verb_01",
+      "word": "walk",
+      "translation": "ходить пешком",
+      "acceptedEnglish": [
+        "walk"
+      ],
+      "acceptedRussian": [
+        "ходить пешком",
+        "идти пешком"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 37,
+      "example": "We walk to school.",
+      "exampleTranslation": "Мы ходим в школу пешком.",
+      "cloze": {
+        "sentence": "We _____ to school.",
+        "acceptedAnswers": [
+          "walk"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "sleep_verb_01",
+      "word": "sleep",
+      "translation": "спать",
+      "acceptedEnglish": [
+        "sleep"
+      ],
+      "acceptedRussian": [
+        "спать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 38,
+      "example": "I sleep for eight hours.",
+      "exampleTranslation": "Я сплю восемь часов.",
+      "cloze": {
+        "sentence": "I _____ for eight hours.",
+        "acceptedAnswers": [
+          "sleep"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "car_noun_01",
+      "word": "car",
+      "translation": "машина",
+      "acceptedEnglish": [
+        "car"
+      ],
+      "acceptedRussian": [
+        "машина",
+        "автомобиль"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 39,
+      "example": "Our car is blue.",
+      "exampleTranslation": "Наша машина синяя.",
+      "cloze": {
+        "sentence": "Our _____ is blue.",
+        "acceptedAnswers": [
+          "car"
+        ]
+      },
+      "imageQuery": "car single object photograph",
+      "image": "images/car_noun_01.webp"
+    },
+    {
+      "id": "bus_noun_01",
+      "word": "bus",
+      "translation": "автобус",
+      "acceptedEnglish": [
+        "bus"
+      ],
+      "acceptedRussian": [
+        "автобус"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 40,
+      "example": "I take the bus to work.",
+      "exampleTranslation": "Я езжу на работу на автобусе.",
+      "cloze": {
+        "sentence": "I take the _____ to work.",
+        "acceptedAnswers": [
+          "bus"
+        ]
+      },
+      "imageQuery": "bus single object photograph",
+      "image": "images/bus_noun_01.webp"
+    },
+    {
+      "id": "ticket_noun_01",
+      "word": "ticket",
+      "translation": "билет",
+      "acceptedEnglish": [
+        "ticket"
+      ],
+      "acceptedRussian": [
+        "билет"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 41,
+      "example": "I need a ticket to London.",
+      "exampleTranslation": "Мне нужен билет до Лондона.",
+      "cloze": {
+        "sentence": "I need a _____ to London.",
+        "acceptedAnswers": [
+          "ticket"
+        ]
+      },
+      "imageQuery": "ticket single object photograph"
+    },
+    {
+      "id": "shop_noun_01",
+      "word": "shop",
+      "translation": "магазин",
+      "acceptedEnglish": [
+        "shop",
+        "store"
+      ],
+      "acceptedRussian": [
+        "магазин"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 42,
+      "example": "The shop is open.",
+      "exampleTranslation": "Магазин открыт.",
+      "cloze": {
+        "sentence": "The _____ is open.",
+        "acceptedAnswers": [
+          "shop"
+        ]
+      },
+      "imageQuery": "shop single object photograph"
+    },
+    {
+      "id": "red_adjective_01",
+      "word": "red",
+      "translation": "красный",
+      "acceptedEnglish": [
+        "red"
+      ],
+      "acceptedRussian": [
+        "красный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 43,
+      "example": "My bag is red.",
+      "exampleTranslation": "Моя сумка красная.",
+      "cloze": {
+        "sentence": "My bag is _____.",
+        "acceptedAnswers": [
+          "red"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "blue_adjective_01",
+      "word": "blue",
+      "translation": "синий",
+      "acceptedEnglish": [
+        "blue"
+      ],
+      "acceptedRussian": [
+        "синий"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 44,
+      "example": "The sky is blue.",
+      "exampleTranslation": "Небо синее.",
+      "cloze": {
+        "sentence": "The sky is _____.",
+        "acceptedAnswers": [
+          "blue"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "big_adjective_01",
+      "word": "big",
+      "translation": "большой",
+      "acceptedEnglish": [
+        "big",
+        "large"
+      ],
+      "acceptedRussian": [
+        "большой",
+        "крупный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 45,
+      "example": "This is a big house.",
+      "exampleTranslation": "Это большой дом.",
+      "cloze": {
+        "sentence": "This is a _____ house.",
+        "acceptedAnswers": [
+          "big"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "small_adjective_01",
+      "word": "small",
+      "translation": "маленький",
+      "acceptedEnglish": [
+        "small"
+      ],
+      "acceptedRussian": [
+        "маленький"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 46,
+      "example": "My room is small.",
+      "exampleTranslation": "Моя комната маленькая.",
+      "cloze": {
+        "sentence": "My room is _____.",
+        "acceptedAnswers": [
+          "small"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "happy_adjective_01",
+      "word": "happy",
+      "translation": "счастливый",
+      "acceptedEnglish": [
+        "happy"
+      ],
+      "acceptedRussian": [
+        "счастливый",
+        "радостный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 47,
+      "example": "I am happy today.",
+      "exampleTranslation": "Сегодня я счастлив.",
+      "cloze": {
+        "sentence": "I am _____ today.",
+        "acceptedAnswers": [
+          "happy"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "hello_expression_01",
+      "word": "hello",
+      "translation": "привет",
+      "acceptedEnglish": [
+        "hello"
+      ],
+      "acceptedRussian": [
+        "привет",
+        "здравствуйте"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 48,
+      "example": "I say hello to my friends.",
+      "exampleTranslation": "Я здороваюсь с друзьями.",
+      "cloze": {
+        "sentence": "I say _____ to my friends.",
+        "acceptedAnswers": [
+          "hello"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "thank_you_expression_01",
+      "word": "thank you",
+      "translation": "спасибо",
+      "acceptedEnglish": [
+        "thank you"
+      ],
+      "acceptedRussian": [
+        "спасибо"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 49,
+      "example": "Thank you for your help.",
+      "exampleTranslation": "Спасибо за помощь.",
+      "cloze": {
+        "sentence": "_____ for your help.",
+        "acceptedAnswers": [
+          "thank you"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "please_expression_01",
+      "word": "please",
+      "translation": "пожалуйста",
+      "acceptedEnglish": [
+        "please"
+      ],
+      "acceptedRussian": [
+        "пожалуйста"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 50,
+      "example": "A glass of water, please.",
+      "exampleTranslation": "Стакан воды, пожалуйста.",
+      "cloze": {
+        "sentence": "A glass of water, _____.",
+        "acceptedAnswers": [
+          "please"
+        ]
+      },
+      "imageQuery": ""
+    },
+    {
+      "id": "orange_noun_01",
+      "word": "orange",
+      "translation": "апельсин",
+      "acceptedEnglish": [
+        "orange"
+      ],
+      "acceptedRussian": [
+        "апельсин"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 51,
+      "example": "I peel an orange.",
+      "exampleTranslation": "Я чищу апельсин.",
+      "imageQuery": "orange",
+      "cloze": {
+        "sentence": "I peel an _____.",
+        "acceptedAnswers": [
+          "orange"
+        ]
+      },
+      "image": "images/orange_noun_01.webp"
+    },
+    {
+      "id": "lemon_noun_01",
+      "word": "lemon",
+      "translation": "лимон",
+      "acceptedEnglish": [
+        "lemon"
+      ],
+      "acceptedRussian": [
+        "лимон"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 52,
+      "example": "There is a lemon in my tea.",
+      "exampleTranslation": "В моём чае лимон.",
+      "imageQuery": "lemon",
+      "cloze": {
+        "sentence": "There is a _____ in my tea.",
+        "acceptedAnswers": [
+          "lemon"
+        ]
+      },
+      "image": "images/lemon_noun_01.webp"
+    },
+    {
+      "id": "potato_noun_01",
+      "word": "potato",
+      "translation": "картофель",
+      "acceptedEnglish": [
+        "potato"
+      ],
+      "acceptedRussian": [
+        "картофель",
+        "картошка",
+        "картофелина"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 53,
+      "example": "I need one potato for the soup.",
+      "exampleTranslation": "Мне нужна одна картофелина для супа.",
+      "imageQuery": "potato",
+      "cloze": {
+        "sentence": "I need one _____ for the soup.",
+        "acceptedAnswers": [
+          "potato"
+        ]
+      },
+      "image": "images/potato_noun_01.webp"
+    },
+    {
+      "id": "tomato_noun_01",
+      "word": "tomato",
+      "translation": "помидор",
+      "acceptedEnglish": [
+        "tomato"
+      ],
+      "acceptedRussian": [
+        "помидор"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 54,
+      "example": "This tomato is red.",
+      "exampleTranslation": "Этот помидор красный.",
+      "imageQuery": "tomato",
+      "cloze": {
+        "sentence": "This _____ is red.",
+        "acceptedAnswers": [
+          "tomato"
+        ]
+      },
+      "image": "images/tomato_noun_01.webp"
+    },
+    {
+      "id": "carrot_noun_01",
+      "word": "carrot",
+      "translation": "морковь",
+      "acceptedEnglish": [
+        "carrot"
+      ],
+      "acceptedRussian": [
+        "морковь",
+        "морковка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 55,
+      "example": "The rabbit eats a carrot.",
+      "exampleTranslation": "Кролик ест морковку.",
+      "imageQuery": "carrot",
+      "cloze": {
+        "sentence": "The rabbit eats a _____.",
+        "acceptedAnswers": [
+          "carrot"
+        ]
+      },
+      "image": "images/carrot_noun_01.webp"
+    },
+    {
+      "id": "onion_noun_01",
+      "word": "onion",
+      "translation": "лук",
+      "acceptedEnglish": [
+        "onion"
+      ],
+      "acceptedRussian": [
+        "лук",
+        "луковица"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 56,
+      "example": "I cut an onion for the soup.",
+      "exampleTranslation": "Я режу луковицу для супа.",
+      "imageQuery": "onion",
+      "cloze": {
+        "sentence": "I cut an _____ for the soup.",
+        "acceptedAnswers": [
+          "onion"
+        ]
+      },
+      "image": "images/onion_noun_01.webp"
+    },
+    {
+      "id": "cucumber_noun_01",
+      "word": "cucumber",
+      "translation": "огурец",
+      "acceptedEnglish": [
+        "cucumber"
+      ],
+      "acceptedRussian": [
+        "огурец"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 57,
+      "example": "I put a cucumber in the salad.",
+      "exampleTranslation": "Я кладу огурец в салат.",
+      "imageQuery": "cucumber",
+      "cloze": {
+        "sentence": "I put a _____ in the salad.",
+        "acceptedAnswers": [
+          "cucumber"
+        ]
+      },
+      "image": "images/cucumber_noun_01.webp"
+    },
+    {
+      "id": "salad_noun_01",
+      "word": "salad",
+      "translation": "салат",
+      "acceptedEnglish": [
+        "salad"
+      ],
+      "acceptedRussian": [
+        "салат"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 58,
+      "example": "We have salad with lunch.",
+      "exampleTranslation": "На обед мы едим салат.",
+      "imageQuery": "salad",
+      "cloze": {
+        "sentence": "We have _____ with lunch.",
+        "acceptedAnswers": [
+          "salad"
+        ]
+      },
+      "image": "images/salad_noun_01.webp"
+    },
+    {
+      "id": "soup_noun_01",
+      "word": "soup",
+      "translation": "суп",
+      "acceptedEnglish": [
+        "soup"
+      ],
+      "acceptedRussian": [
+        "суп"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 59,
+      "example": "This soup is hot.",
+      "exampleTranslation": "Этот суп горячий.",
+      "imageQuery": "soup",
+      "cloze": {
+        "sentence": "This _____ is hot.",
+        "acceptedAnswers": [
+          "soup"
+        ]
+      },
+      "image": "images/soup_noun_01.webp"
+    },
+    {
+      "id": "meat_noun_01",
+      "word": "meat",
+      "translation": "мясо",
+      "acceptedEnglish": [
+        "meat"
+      ],
+      "acceptedRussian": [
+        "мясо"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 60,
+      "example": "We buy meat at the market.",
+      "exampleTranslation": "Мы покупаем мясо на рынке.",
+      "imageQuery": "meat",
+      "cloze": {
+        "sentence": "We buy _____ at the market.",
+        "acceptedAnswers": [
+          "meat"
+        ]
+      },
+      "image": "images/meat_noun_01.webp"
+    },
+    {
+      "id": "chicken_noun_01",
+      "word": "chicken",
+      "translation": "курица (мясо)",
+      "acceptedEnglish": [
+        "chicken"
+      ],
+      "acceptedRussian": [
+        "курица (мясо)",
+        "курятина"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 61,
+      "example": "I have chicken for dinner.",
+      "exampleTranslation": "На ужин я ем курицу.",
+      "imageQuery": "cooked chicken food",
+      "cloze": {
+        "sentence": "I have _____ for dinner.",
+        "acceptedAnswers": [
+          "chicken"
+        ]
+      },
+      "image": "images/chicken_noun_01.webp"
+    },
+    {
+      "id": "fish_noun_01",
+      "word": "fish",
+      "translation": "рыба",
+      "acceptedEnglish": [
+        "fish"
+      ],
+      "acceptedRussian": [
+        "рыба"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 62,
+      "example": "We can see a fish in the water.",
+      "exampleTranslation": "Мы видим рыбу в воде.",
+      "imageQuery": "fish underwater",
+      "cloze": {
+        "sentence": "We can see a _____ in the water.",
+        "acceptedAnswers": [
+          "fish"
+        ]
+      },
+      "image": "images/fish_noun_01.webp"
+    },
+    {
+      "id": "salt_noun_01",
+      "word": "salt",
+      "translation": "соль",
+      "acceptedEnglish": [
+        "salt"
+      ],
+      "acceptedRussian": [
+        "соль"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 63,
+      "example": "Please pass the salt.",
+      "exampleTranslation": "Пожалуйста, передай соль.",
+      "imageQuery": "salt",
+      "cloze": {
+        "sentence": "Please pass the _____.",
+        "acceptedAnswers": [
+          "salt"
+        ]
+      }
+    },
+    {
+      "id": "sugar_noun_01",
+      "word": "sugar",
+      "translation": "сахар",
+      "acceptedEnglish": [
+        "sugar"
+      ],
+      "acceptedRussian": [
+        "сахар"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 64,
+      "example": "I do not put sugar in my tea.",
+      "exampleTranslation": "Я не кладу сахар в чай.",
+      "imageQuery": "sugar",
+      "cloze": {
+        "sentence": "I do not put _____ in my tea.",
+        "acceptedAnswers": [
+          "sugar"
+        ]
+      }
+    },
+    {
+      "id": "butter_noun_01",
+      "word": "butter",
+      "translation": "сливочное масло",
+      "acceptedEnglish": [
+        "butter"
+      ],
+      "acceptedRussian": [
+        "сливочное масло"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 65,
+      "example": "I put butter on my bread.",
+      "exampleTranslation": "Я намазываю сливочное масло на хлеб.",
+      "imageQuery": "butter",
+      "cloze": {
+        "sentence": "I put _____ on my bread.",
+        "acceptedAnswers": [
+          "butter"
+        ]
+      },
+      "image": "images/butter_noun_01.webp"
+    },
+    {
+      "id": "honey_noun_01",
+      "word": "honey",
+      "translation": "мёд",
+      "acceptedEnglish": [
+        "honey"
+      ],
+      "acceptedRussian": [
+        "мёд"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 66,
+      "example": "I like tea with honey.",
+      "exampleTranslation": "Мне нравится чай с мёдом.",
+      "imageQuery": "honey",
+      "cloze": {
+        "sentence": "I like tea with _____.",
+        "acceptedAnswers": [
+          "honey"
+        ]
+      },
+      "image": "images/honey_noun_01.webp"
+    },
+    {
+      "id": "juice_noun_01",
+      "word": "juice",
+      "translation": "сок",
+      "acceptedEnglish": [
+        "juice"
+      ],
+      "acceptedRussian": [
+        "сок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 67,
+      "example": "Would you like some orange juice?",
+      "exampleTranslation": "Хотите апельсинового сока?",
+      "imageQuery": "juice",
+      "cloze": {
+        "sentence": "Would you like some orange _____?",
+        "acceptedAnswers": [
+          "juice"
+        ]
+      },
+      "image": "images/juice_noun_01.webp"
+    },
+    {
+      "id": "breakfast_noun_01",
+      "word": "breakfast",
+      "translation": "завтрак",
+      "acceptedEnglish": [
+        "breakfast"
+      ],
+      "acceptedRussian": [
+        "завтрак"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 68,
+      "example": "I have breakfast at eight.",
+      "exampleTranslation": "Я завтракаю в восемь.",
+      "imageQuery": "breakfast",
+      "cloze": {
+        "sentence": "I have _____ at eight.",
+        "acceptedAnswers": [
+          "breakfast"
+        ]
+      },
+      "image": "images/breakfast_noun_01.webp"
+    },
+    {
+      "id": "lunch_noun_01",
+      "word": "lunch",
+      "translation": "обед",
+      "acceptedEnglish": [
+        "lunch"
+      ],
+      "acceptedRussian": [
+        "обед"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 69,
+      "example": "We have lunch at school.",
+      "exampleTranslation": "Мы обедаем в школе.",
+      "imageQuery": "lunch",
+      "cloze": {
+        "sentence": "We have _____ at school.",
+        "acceptedAnswers": [
+          "lunch"
+        ]
+      }
+    },
+    {
+      "id": "dinner_noun_01",
+      "word": "dinner",
+      "translation": "ужин",
+      "acceptedEnglish": [
+        "dinner"
+      ],
+      "acceptedRussian": [
+        "ужин"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 70,
+      "example": "My family eats dinner together.",
+      "exampleTranslation": "Моя семья ужинает вместе.",
+      "imageQuery": "dinner",
+      "cloze": {
+        "sentence": "My family eats _____ together.",
+        "acceptedAnswers": [
+          "dinner"
+        ]
+      }
+    },
+    {
+      "id": "fruit_noun_01",
+      "word": "fruit",
+      "translation": "фрукты",
+      "acceptedEnglish": [
+        "fruit"
+      ],
+      "acceptedRussian": [
+        "фрукты"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 71,
+      "example": "I eat fresh fruit every day.",
+      "exampleTranslation": "Я каждый день ем свежие фрукты.",
+      "imageQuery": "fruit",
+      "cloze": {
+        "sentence": "I eat fresh _____ every day.",
+        "acceptedAnswers": [
+          "fruit"
+        ]
+      },
+      "image": "images/fruit_noun_01.webp"
+    },
+    {
+      "id": "vegetable_noun_01",
+      "word": "vegetable",
+      "translation": "овощ",
+      "acceptedEnglish": [
+        "vegetable"
+      ],
+      "acceptedRussian": [
+        "овощ"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 72,
+      "example": "A carrot is a vegetable.",
+      "exampleTranslation": "Морковь — это овощ.",
+      "imageQuery": "vegetable",
+      "cloze": {
+        "sentence": "A carrot is a _____.",
+        "acceptedAnswers": [
+          "vegetable"
+        ]
+      },
+      "image": "images/vegetable_noun_01.webp"
+    },
+    {
+      "id": "sandwich_noun_01",
+      "word": "sandwich",
+      "translation": "бутерброд",
+      "acceptedEnglish": [
+        "sandwich"
+      ],
+      "acceptedRussian": [
+        "бутерброд"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 73,
+      "example": "I make a cheese sandwich.",
+      "exampleTranslation": "Я делаю бутерброд с сыром.",
+      "imageQuery": "sandwich",
+      "cloze": {
+        "sentence": "I make a cheese _____.",
+        "acceptedAnswers": [
+          "sandwich"
+        ]
+      },
+      "image": "images/sandwich_noun_01.webp"
+    },
+    {
+      "id": "cake_noun_01",
+      "word": "cake",
+      "translation": "торт",
+      "acceptedEnglish": [
+        "cake"
+      ],
+      "acceptedRussian": [
+        "торт"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 74,
+      "example": "This cake is for your birthday.",
+      "exampleTranslation": "Этот торт на твой день рождения.",
+      "imageQuery": "cake",
+      "cloze": {
+        "sentence": "This _____ is for your birthday.",
+        "acceptedAnswers": [
+          "cake"
+        ]
+      },
+      "image": "images/cake_noun_01.webp"
+    },
+    {
+      "id": "chocolate_noun_01",
+      "word": "chocolate",
+      "translation": "шоколад",
+      "acceptedEnglish": [
+        "chocolate"
+      ],
+      "acceptedRussian": [
+        "шоколад"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "food",
+      "priority": 75,
+      "example": "I like dark chocolate.",
+      "exampleTranslation": "Мне нравится тёмный шоколад.",
+      "imageQuery": "chocolate",
+      "cloze": {
+        "sentence": "I like dark _____.",
+        "acceptedAnswers": [
+          "chocolate"
+        ]
+      },
+      "image": "images/chocolate_noun_01.webp"
+    },
+    {
+      "id": "family_noun_01",
+      "word": "family",
+      "translation": "семья",
+      "acceptedEnglish": [
+        "family"
+      ],
+      "acceptedRussian": [
+        "семья"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 76,
+      "example": "My family lives in this house.",
+      "exampleTranslation": "Моя семья живёт в этом доме.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ lives in this house.",
+        "acceptedAnswers": [
+          "family"
+        ]
+      }
+    },
+    {
+      "id": "parents_noun_01",
+      "word": "parents",
+      "translation": "родители",
+      "acceptedEnglish": [
+        "parents"
+      ],
+      "acceptedRussian": [
+        "родители"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 77,
+      "example": "My parents are at home.",
+      "exampleTranslation": "Мои родители дома.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ are at home.",
+        "acceptedAnswers": [
+          "parents"
+        ]
+      }
+    },
+    {
+      "id": "sister_noun_01",
+      "word": "sister",
+      "translation": "сестра",
+      "acceptedEnglish": [
+        "sister"
+      ],
+      "acceptedRussian": [
+        "сестра"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 78,
+      "example": "My sister is ten years old.",
+      "exampleTranslation": "Моей сестре десять лет.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ is ten years old.",
+        "acceptedAnswers": [
+          "sister"
+        ]
+      }
+    },
+    {
+      "id": "brother_noun_01",
+      "word": "brother",
+      "translation": "брат",
+      "acceptedEnglish": [
+        "brother"
+      ],
+      "acceptedRussian": [
+        "брат"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 79,
+      "example": "My brother plays football.",
+      "exampleTranslation": "Мой брат играет в футбол.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ plays football.",
+        "acceptedAnswers": [
+          "brother"
+        ]
+      }
+    },
+    {
+      "id": "daughter_noun_01",
+      "word": "daughter",
+      "translation": "дочь",
+      "acceptedEnglish": [
+        "daughter"
+      ],
+      "acceptedRussian": [
+        "дочь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 80,
+      "example": "Their daughter goes to school.",
+      "exampleTranslation": "Их дочь ходит в школу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Their _____ goes to school.",
+        "acceptedAnswers": [
+          "daughter"
+        ]
+      }
+    },
+    {
+      "id": "son_noun_01",
+      "word": "son",
+      "translation": "сын",
+      "acceptedEnglish": [
+        "son"
+      ],
+      "acceptedRussian": [
+        "сын"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 81,
+      "example": "Their son likes music.",
+      "exampleTranslation": "Их сын любит музыку.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Their _____ likes music.",
+        "acceptedAnswers": [
+          "son"
+        ]
+      }
+    },
+    {
+      "id": "child_noun_01",
+      "word": "child",
+      "translation": "ребёнок",
+      "acceptedEnglish": [
+        "child"
+      ],
+      "acceptedRussian": [
+        "ребёнок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 82,
+      "example": "The child is playing in the garden.",
+      "exampleTranslation": "Ребёнок играет в саду.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is playing in the garden.",
+        "acceptedAnswers": [
+          "child"
+        ]
+      }
+    },
+    {
+      "id": "baby_noun_01",
+      "word": "baby",
+      "translation": "младенец",
+      "acceptedEnglish": [
+        "baby"
+      ],
+      "acceptedRussian": [
+        "младенец"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 83,
+      "example": "The baby is sleeping.",
+      "exampleTranslation": "Младенец спит.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is sleeping.",
+        "acceptedAnswers": [
+          "baby"
+        ]
+      },
+      "image": "images/baby_noun_01.webp"
+    },
+    {
+      "id": "wife_noun_01",
+      "word": "wife",
+      "translation": "жена",
+      "acceptedEnglish": [
+        "wife"
+      ],
+      "acceptedRussian": [
+        "жена"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 84,
+      "example": "His wife is a doctor.",
+      "exampleTranslation": "Его жена — врач.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "His _____ is a doctor.",
+        "acceptedAnswers": [
+          "wife"
+        ]
+      }
+    },
+    {
+      "id": "husband_noun_01",
+      "word": "husband",
+      "translation": "муж",
+      "acceptedEnglish": [
+        "husband"
+      ],
+      "acceptedRussian": [
+        "муж"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 85,
+      "example": "Her husband is a teacher.",
+      "exampleTranslation": "Её муж — учитель.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Her _____ is a teacher.",
+        "acceptedAnswers": [
+          "husband"
+        ]
+      }
+    },
+    {
+      "id": "kitchen_noun_01",
+      "word": "kitchen",
+      "translation": "кухня",
+      "acceptedEnglish": [
+        "kitchen"
+      ],
+      "acceptedRussian": [
+        "кухня"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 86,
+      "example": "We cook in the kitchen.",
+      "exampleTranslation": "Мы готовим на кухне.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We cook in the _____.",
+        "acceptedAnswers": [
+          "kitchen"
+        ]
+      }
+    },
+    {
+      "id": "bathroom_noun_01",
+      "word": "bathroom",
+      "translation": "ванная комната",
+      "acceptedEnglish": [
+        "bathroom"
+      ],
+      "acceptedRussian": [
+        "ванная комната"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 87,
+      "example": "The bathroom is upstairs.",
+      "exampleTranslation": "Ванная комната наверху.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is upstairs.",
+        "acceptedAnswers": [
+          "bathroom"
+        ]
+      }
+    },
+    {
+      "id": "bedroom_noun_01",
+      "word": "bedroom",
+      "translation": "спальня",
+      "acceptedEnglish": [
+        "bedroom"
+      ],
+      "acceptedRussian": [
+        "спальня"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 88,
+      "example": "My bedroom has two windows.",
+      "exampleTranslation": "В моей спальне два окна.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ has two windows.",
+        "acceptedAnswers": [
+          "bedroom"
+        ]
+      }
+    },
+    {
+      "id": "living_room_noun_01",
+      "word": "living room",
+      "translation": "гостиная",
+      "acceptedEnglish": [
+        "living room"
+      ],
+      "acceptedRussian": [
+        "гостиная"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 89,
+      "example": "We watch TV in the living room.",
+      "exampleTranslation": "Мы смотрим телевизор в гостиной.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We watch TV in the _____.",
+        "acceptedAnswers": [
+          "living room"
+        ]
+      }
+    },
+    {
+      "id": "garden_noun_01",
+      "word": "garden",
+      "translation": "сад",
+      "acceptedEnglish": [
+        "garden"
+      ],
+      "acceptedRussian": [
+        "сад"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 90,
+      "example": "There are flowers in the garden.",
+      "exampleTranslation": "В саду растут цветы.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are flowers in the _____.",
+        "acceptedAnswers": [
+          "garden"
+        ]
+      }
+    },
+    {
+      "id": "wall_noun_01",
+      "word": "wall",
+      "translation": "стена",
+      "acceptedEnglish": [
+        "wall"
+      ],
+      "acceptedRussian": [
+        "стена"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 91,
+      "example": "The picture is on the wall.",
+      "exampleTranslation": "Картина на стене.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The picture is on the _____.",
+        "acceptedAnswers": [
+          "wall"
+        ]
+      },
+      "image": "images/wall_noun_01.webp"
+    },
+    {
+      "id": "floor_noun_01",
+      "word": "floor",
+      "translation": "пол",
+      "acceptedEnglish": [
+        "floor"
+      ],
+      "acceptedRussian": [
+        "пол"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 92,
+      "example": "The bag is on the floor.",
+      "exampleTranslation": "Сумка на полу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The bag is on the _____.",
+        "acceptedAnswers": [
+          "floor"
+        ]
+      }
+    },
+    {
+      "id": "roof_noun_01",
+      "word": "roof",
+      "translation": "крыша",
+      "acceptedEnglish": [
+        "roof"
+      ],
+      "acceptedRussian": [
+        "крыша"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 93,
+      "example": "The roof of our house is red.",
+      "exampleTranslation": "Крыша нашего дома красная.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ of our house is red.",
+        "acceptedAnswers": [
+          "roof"
+        ]
+      }
+    },
+    {
+      "id": "sofa_noun_01",
+      "word": "sofa",
+      "translation": "диван",
+      "acceptedEnglish": [
+        "sofa",
+        "couch"
+      ],
+      "acceptedRussian": [
+        "диван"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 94,
+      "example": "The cat is sleeping on the sofa.",
+      "exampleTranslation": "Кошка спит на диване.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The cat is sleeping on the _____.",
+        "acceptedAnswers": [
+          "sofa",
+          "couch"
+        ]
+      },
+      "image": "images/sofa_noun_01.webp"
+    },
+    {
+      "id": "lamp_noun_01",
+      "word": "lamp",
+      "translation": "лампа",
+      "acceptedEnglish": [
+        "lamp"
+      ],
+      "acceptedRussian": [
+        "лампа"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 95,
+      "example": "The lamp is next to my bed.",
+      "exampleTranslation": "Лампа рядом с моей кроватью.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is next to my bed.",
+        "acceptedAnswers": [
+          "lamp"
+        ]
+      },
+      "image": "images/lamp_noun_01.webp"
+    },
+    {
+      "id": "mirror_noun_01",
+      "word": "mirror",
+      "translation": "зеркало",
+      "acceptedEnglish": [
+        "mirror"
+      ],
+      "acceptedRussian": [
+        "зеркало"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 96,
+      "example": "I look in the mirror.",
+      "exampleTranslation": "Я смотрю в зеркало.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I look in the _____.",
+        "acceptedAnswers": [
+          "mirror"
+        ]
+      },
+      "image": "images/mirror_noun_01.webp"
+    },
+    {
+      "id": "key_noun_01",
+      "word": "key",
+      "translation": "ключ",
+      "acceptedEnglish": [
+        "key"
+      ],
+      "acceptedRussian": [
+        "ключ"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 97,
+      "example": "This is the key to my house.",
+      "exampleTranslation": "Это ключ от моего дома.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This is the _____ to my house.",
+        "acceptedAnswers": [
+          "key"
+        ]
+      },
+      "image": "images/key_noun_01.webp"
+    },
+    {
+      "id": "towel_noun_01",
+      "word": "towel",
+      "translation": "полотенце",
+      "acceptedEnglish": [
+        "towel"
+      ],
+      "acceptedRussian": [
+        "полотенце"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 98,
+      "example": "I need a clean towel.",
+      "exampleTranslation": "Мне нужно чистое полотенце.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I need a clean _____.",
+        "acceptedAnswers": [
+          "towel"
+        ]
+      },
+      "image": "images/towel_noun_01.webp"
+    },
+    {
+      "id": "soap_noun_01",
+      "word": "soap",
+      "translation": "мыло",
+      "acceptedEnglish": [
+        "soap"
+      ],
+      "acceptedRussian": [
+        "мыло"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 99,
+      "example": "I wash my hands with soap.",
+      "exampleTranslation": "Я мою руки с мылом.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I wash my hands with _____.",
+        "acceptedAnswers": [
+          "soap"
+        ]
+      },
+      "image": "images/soap_noun_01.webp"
+    },
+    {
+      "id": "plate_noun_01",
+      "word": "plate",
+      "translation": "тарелка",
+      "acceptedEnglish": [
+        "plate"
+      ],
+      "acceptedRussian": [
+        "тарелка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "home",
+      "priority": 100,
+      "example": "Put the bread on a plate.",
+      "exampleTranslation": "Положи хлеб на тарелку.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Put the bread on a _____.",
+        "acceptedAnswers": [
+          "plate"
+        ]
+      },
+      "image": "images/plate_noun_01.webp"
+    },
+    {
+      "id": "horse_noun_01",
+      "word": "horse",
+      "translation": "лошадь",
+      "acceptedEnglish": [
+        "horse"
+      ],
+      "acceptedRussian": [
+        "лошадь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 101,
+      "example": "The horse is eating grass.",
+      "exampleTranslation": "Лошадь ест траву.",
+      "imageQuery": "horse",
+      "cloze": {
+        "sentence": "The _____ is eating grass.",
+        "acceptedAnswers": [
+          "horse"
+        ]
+      },
+      "image": "images/horse_noun_01.webp"
+    },
+    {
+      "id": "cow_noun_01",
+      "word": "cow",
+      "translation": "корова",
+      "acceptedEnglish": [
+        "cow"
+      ],
+      "acceptedRussian": [
+        "корова"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 102,
+      "example": "The cow is in the field.",
+      "exampleTranslation": "Корова в поле.",
+      "imageQuery": "cow",
+      "cloze": {
+        "sentence": "The _____ is in the field.",
+        "acceptedAnswers": [
+          "cow"
+        ]
+      },
+      "image": "images/cow_noun_01.webp"
+    },
+    {
+      "id": "pig_noun_01",
+      "word": "pig",
+      "translation": "свинья",
+      "acceptedEnglish": [
+        "pig"
+      ],
+      "acceptedRussian": [
+        "свинья"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 103,
+      "example": "There is a pig on the farm.",
+      "exampleTranslation": "На ферме есть свинья.",
+      "imageQuery": "pig",
+      "cloze": {
+        "sentence": "There is a _____ on the farm.",
+        "acceptedAnswers": [
+          "pig"
+        ]
+      },
+      "image": "images/pig_noun_01.webp"
+    },
+    {
+      "id": "sheep_noun_01",
+      "word": "sheep",
+      "translation": "овца",
+      "acceptedEnglish": [
+        "sheep"
+      ],
+      "acceptedRussian": [
+        "овца"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 104,
+      "example": "The sheep has a white coat.",
+      "exampleTranslation": "У овцы белая шерсть.",
+      "imageQuery": "sheep",
+      "cloze": {
+        "sentence": "The _____ has a white coat.",
+        "acceptedAnswers": [
+          "sheep"
+        ]
+      },
+      "image": "images/sheep_noun_01.webp"
+    },
+    {
+      "id": "goat_noun_01",
+      "word": "goat",
+      "translation": "коза",
+      "acceptedEnglish": [
+        "goat"
+      ],
+      "acceptedRussian": [
+        "коза"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 105,
+      "example": "The goat is near the fence.",
+      "exampleTranslation": "Коза возле забора.",
+      "imageQuery": "goat",
+      "cloze": {
+        "sentence": "The _____ is near the fence.",
+        "acceptedAnswers": [
+          "goat"
+        ]
+      },
+      "image": "images/goat_noun_01.webp"
+    },
+    {
+      "id": "duck_noun_01",
+      "word": "duck",
+      "translation": "утка",
+      "acceptedEnglish": [
+        "duck"
+      ],
+      "acceptedRussian": [
+        "утка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 106,
+      "example": "The duck is on the water.",
+      "exampleTranslation": "Утка на воде.",
+      "imageQuery": "duck",
+      "cloze": {
+        "sentence": "The _____ is on the water.",
+        "acceptedAnswers": [
+          "duck"
+        ]
+      },
+      "image": "images/duck_noun_01.webp"
+    },
+    {
+      "id": "rabbit_noun_01",
+      "word": "rabbit",
+      "translation": "кролик",
+      "acceptedEnglish": [
+        "rabbit"
+      ],
+      "acceptedRussian": [
+        "кролик"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 107,
+      "example": "The rabbit has long ears.",
+      "exampleTranslation": "У кролика длинные уши.",
+      "imageQuery": "rabbit",
+      "cloze": {
+        "sentence": "The _____ has long ears.",
+        "acceptedAnswers": [
+          "rabbit"
+        ]
+      },
+      "image": "images/rabbit_noun_01.webp"
+    },
+    {
+      "id": "mouse_noun_01",
+      "word": "mouse",
+      "translation": "мышь",
+      "acceptedEnglish": [
+        "mouse"
+      ],
+      "acceptedRussian": [
+        "мышь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 108,
+      "example": "A small mouse is under the table.",
+      "exampleTranslation": "Под столом маленькая мышь.",
+      "imageQuery": "mouse animal",
+      "cloze": {
+        "sentence": "A small _____ is under the table.",
+        "acceptedAnswers": [
+          "mouse"
+        ]
+      },
+      "image": "images/mouse_noun_01.webp"
+    },
+    {
+      "id": "lion_noun_01",
+      "word": "lion",
+      "translation": "лев",
+      "acceptedEnglish": [
+        "lion"
+      ],
+      "acceptedRussian": [
+        "лев"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 109,
+      "example": "The lion is a large animal.",
+      "exampleTranslation": "Лев — большое животное.",
+      "imageQuery": "lion",
+      "cloze": {
+        "sentence": "The _____ is a large animal.",
+        "acceptedAnswers": [
+          "lion"
+        ]
+      },
+      "image": "images/lion_noun_01.webp"
+    },
+    {
+      "id": "tiger_noun_01",
+      "word": "tiger",
+      "translation": "тигр",
+      "acceptedEnglish": [
+        "tiger"
+      ],
+      "acceptedRussian": [
+        "тигр"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 110,
+      "example": "The tiger has black stripes.",
+      "exampleTranslation": "У тигра чёрные полосы.",
+      "imageQuery": "tiger",
+      "cloze": {
+        "sentence": "The _____ has black stripes.",
+        "acceptedAnswers": [
+          "tiger"
+        ]
+      },
+      "image": "images/tiger_noun_01.webp"
+    },
+    {
+      "id": "bear_noun_01",
+      "word": "bear",
+      "translation": "медведь",
+      "acceptedEnglish": [
+        "bear"
+      ],
+      "acceptedRussian": [
+        "медведь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 111,
+      "example": "The bear lives in the forest.",
+      "exampleTranslation": "Медведь живёт в лесу.",
+      "imageQuery": "bear",
+      "cloze": {
+        "sentence": "The _____ lives in the forest.",
+        "acceptedAnswers": [
+          "bear"
+        ]
+      },
+      "image": "images/bear_noun_01.webp"
+    },
+    {
+      "id": "elephant_noun_01",
+      "word": "elephant",
+      "translation": "слон",
+      "acceptedEnglish": [
+        "elephant"
+      ],
+      "acceptedRussian": [
+        "слон"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 112,
+      "example": "The elephant has a long trunk.",
+      "exampleTranslation": "У слона длинный хобот.",
+      "imageQuery": "elephant",
+      "cloze": {
+        "sentence": "The _____ has a long trunk.",
+        "acceptedAnswers": [
+          "elephant"
+        ]
+      },
+      "image": "images/elephant_noun_01.webp"
+    },
+    {
+      "id": "monkey_noun_01",
+      "word": "monkey",
+      "translation": "обезьяна",
+      "acceptedEnglish": [
+        "monkey"
+      ],
+      "acceptedRussian": [
+        "обезьяна"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 113,
+      "example": "The monkey is in the tree.",
+      "exampleTranslation": "Обезьяна на дереве.",
+      "imageQuery": "monkey",
+      "cloze": {
+        "sentence": "The _____ is in the tree.",
+        "acceptedAnswers": [
+          "monkey"
+        ]
+      },
+      "image": "images/monkey_noun_01.webp"
+    },
+    {
+      "id": "fox_noun_01",
+      "word": "fox",
+      "translation": "лиса",
+      "acceptedEnglish": [
+        "fox"
+      ],
+      "acceptedRussian": [
+        "лиса"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 114,
+      "example": "The fox has a long tail.",
+      "exampleTranslation": "У лисы длинный хвост.",
+      "imageQuery": "fox",
+      "cloze": {
+        "sentence": "The _____ has a long tail.",
+        "acceptedAnswers": [
+          "fox"
+        ]
+      },
+      "image": "images/fox_noun_01.webp"
+    },
+    {
+      "id": "wolf_noun_01",
+      "word": "wolf",
+      "translation": "волк",
+      "acceptedEnglish": [
+        "wolf"
+      ],
+      "acceptedRussian": [
+        "волк"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 115,
+      "example": "The wolf runs through the forest.",
+      "exampleTranslation": "Волк бежит через лес.",
+      "imageQuery": "wolf",
+      "cloze": {
+        "sentence": "The _____ runs through the forest.",
+        "acceptedAnswers": [
+          "wolf"
+        ]
+      },
+      "image": "images/wolf_noun_01.webp"
+    },
+    {
+      "id": "frog_noun_01",
+      "word": "frog",
+      "translation": "лягушка",
+      "acceptedEnglish": [
+        "frog"
+      ],
+      "acceptedRussian": [
+        "лягушка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 116,
+      "example": "A frog is sitting near the water.",
+      "exampleTranslation": "У воды сидит лягушка.",
+      "imageQuery": "frog",
+      "cloze": {
+        "sentence": "A _____ is sitting near the water.",
+        "acceptedAnswers": [
+          "frog"
+        ]
+      },
+      "image": "images/frog_noun_01.webp"
+    },
+    {
+      "id": "butterfly_noun_01",
+      "word": "butterfly",
+      "translation": "бабочка",
+      "acceptedEnglish": [
+        "butterfly"
+      ],
+      "acceptedRussian": [
+        "бабочка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 117,
+      "example": "A butterfly is on the flower.",
+      "exampleTranslation": "На цветке бабочка.",
+      "imageQuery": "butterfly",
+      "cloze": {
+        "sentence": "A _____ is on the flower.",
+        "acceptedAnswers": [
+          "butterfly"
+        ]
+      },
+      "image": "images/butterfly_noun_01.webp"
+    },
+    {
+      "id": "bee_noun_01",
+      "word": "bee",
+      "translation": "пчела",
+      "acceptedEnglish": [
+        "bee"
+      ],
+      "acceptedRussian": [
+        "пчела"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 118,
+      "example": "A bee flies over the flowers.",
+      "exampleTranslation": "Над цветами летает пчела.",
+      "imageQuery": "bee",
+      "cloze": {
+        "sentence": "A _____ flies over the flowers.",
+        "acceptedAnswers": [
+          "bee"
+        ]
+      },
+      "image": "images/bee_noun_01.webp"
+    },
+    {
+      "id": "river_noun_01",
+      "word": "river",
+      "translation": "река",
+      "acceptedEnglish": [
+        "river"
+      ],
+      "acceptedRussian": [
+        "река"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 119,
+      "example": "There is a bridge over the river.",
+      "exampleTranslation": "Через реку перекинут мост.",
+      "imageQuery": "river",
+      "cloze": {
+        "sentence": "There is a bridge over the _____.",
+        "acceptedAnswers": [
+          "river"
+        ]
+      }
+    },
+    {
+      "id": "mountain_noun_01",
+      "word": "mountain",
+      "translation": "гора",
+      "acceptedEnglish": [
+        "mountain"
+      ],
+      "acceptedRussian": [
+        "гора"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "nature",
+      "priority": 120,
+      "example": "We can see a mountain from here.",
+      "exampleTranslation": "Отсюда видна гора.",
+      "imageQuery": "mountain",
+      "cloze": {
+        "sentence": "We can see a _____ from here.",
+        "acceptedAnswers": [
+          "mountain"
+        ]
+      }
+    },
+    {
+      "id": "student_noun_01",
+      "word": "student",
+      "translation": "учащийся",
+      "acceptedEnglish": [
+        "student"
+      ],
+      "acceptedRussian": [
+        "учащийся",
+        "ученик",
+        "студент"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 121,
+      "example": "Every student has a notebook.",
+      "exampleTranslation": "У каждого учащегося есть тетрадь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Every _____ has a notebook.",
+        "acceptedAnswers": [
+          "student"
+        ]
+      }
+    },
+    {
+      "id": "lesson_noun_01",
+      "word": "lesson",
+      "translation": "урок",
+      "acceptedEnglish": [
+        "lesson"
+      ],
+      "acceptedRussian": [
+        "урок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 122,
+      "example": "Our English lesson starts at nine.",
+      "exampleTranslation": "Наш урок английского начинается в девять.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Our English _____ starts at nine.",
+        "acceptedAnswers": [
+          "lesson"
+        ]
+      }
+    },
+    {
+      "id": "homework_noun_01",
+      "word": "homework",
+      "translation": "домашнее задание",
+      "acceptedEnglish": [
+        "homework"
+      ],
+      "acceptedRussian": [
+        "домашнее задание"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 123,
+      "example": "I do my homework after school.",
+      "exampleTranslation": "Я делаю домашнее задание после школы.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I do my _____ after school.",
+        "acceptedAnswers": [
+          "homework"
+        ]
+      }
+    },
+    {
+      "id": "question_noun_01",
+      "word": "question",
+      "translation": "вопрос",
+      "acceptedEnglish": [
+        "question"
+      ],
+      "acceptedRussian": [
+        "вопрос"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 124,
+      "example": "I have a question for the teacher.",
+      "exampleTranslation": "У меня есть вопрос к учителю.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I have a _____ for the teacher.",
+        "acceptedAnswers": [
+          "question"
+        ]
+      }
+    },
+    {
+      "id": "answer_noun_01",
+      "word": "answer",
+      "translation": "ответ",
+      "acceptedEnglish": [
+        "answer"
+      ],
+      "acceptedRussian": [
+        "ответ"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 125,
+      "example": "Please write your answer here.",
+      "exampleTranslation": "Пожалуйста, напиши свой ответ здесь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please write your _____ here.",
+        "acceptedAnswers": [
+          "answer"
+        ]
+      }
+    },
+    {
+      "id": "notebook_noun_01",
+      "word": "notebook",
+      "translation": "тетрадь",
+      "acceptedEnglish": [
+        "notebook"
+      ],
+      "acceptedRussian": [
+        "тетрадь",
+        "блокнот"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 126,
+      "example": "I write new words in my notebook.",
+      "exampleTranslation": "Я записываю новые слова в тетрадь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I write new words in my _____.",
+        "acceptedAnswers": [
+          "notebook"
+        ]
+      },
+      "image": "images/notebook_noun_01.webp"
+    },
+    {
+      "id": "pencil_noun_01",
+      "word": "pencil",
+      "translation": "карандаш",
+      "acceptedEnglish": [
+        "pencil"
+      ],
+      "acceptedRussian": [
+        "карандаш"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 127,
+      "example": "I draw with a pencil.",
+      "exampleTranslation": "Я рисую карандашом.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I draw with a _____.",
+        "acceptedAnswers": [
+          "pencil"
+        ]
+      },
+      "image": "images/pencil_noun_01.webp"
+    },
+    {
+      "id": "paper_noun_01",
+      "word": "paper",
+      "translation": "бумага",
+      "acceptedEnglish": [
+        "paper"
+      ],
+      "acceptedRussian": [
+        "бумага"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 128,
+      "example": "I need a piece of paper.",
+      "exampleTranslation": "Мне нужен лист бумаги.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I need a piece of _____.",
+        "acceptedAnswers": [
+          "paper"
+        ]
+      },
+      "image": "images/paper_noun_01.webp"
+    },
+    {
+      "id": "bag_noun_01",
+      "word": "bag",
+      "translation": "сумка",
+      "acceptedEnglish": [
+        "bag"
+      ],
+      "acceptedRussian": [
+        "сумка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 129,
+      "example": "My book is in my bag.",
+      "exampleTranslation": "Моя книга в сумке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My book is in my _____.",
+        "acceptedAnswers": [
+          "bag"
+        ]
+      },
+      "image": "images/bag_noun_01.webp"
+    },
+    {
+      "id": "desk_noun_01",
+      "word": "desk",
+      "translation": "письменный стол",
+      "acceptedEnglish": [
+        "desk"
+      ],
+      "acceptedRussian": [
+        "письменный стол"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 130,
+      "example": "My computer is on my desk.",
+      "exampleTranslation": "Мой компьютер на письменном столе.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My computer is on my _____.",
+        "acceptedAnswers": [
+          "desk"
+        ]
+      },
+      "image": "images/desk_noun_01.webp"
+    },
+    {
+      "id": "computer_noun_01",
+      "word": "computer",
+      "translation": "компьютер",
+      "acceptedEnglish": [
+        "computer"
+      ],
+      "acceptedRussian": [
+        "компьютер"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 131,
+      "example": "I use a computer at work.",
+      "exampleTranslation": "На работе я пользуюсь компьютером.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I use a _____ at work.",
+        "acceptedAnswers": [
+          "computer"
+        ]
+      },
+      "image": "images/computer_noun_01.webp"
+    },
+    {
+      "id": "phone_noun_01",
+      "word": "phone",
+      "translation": "телефон",
+      "acceptedEnglish": [
+        "phone"
+      ],
+      "acceptedRussian": [
+        "телефон"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 132,
+      "example": "My phone is in my pocket.",
+      "exampleTranslation": "Мой телефон в кармане.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ is in my pocket.",
+        "acceptedAnswers": [
+          "phone"
+        ]
+      }
+    },
+    {
+      "id": "email_noun_01",
+      "word": "email",
+      "translation": "электронное письмо",
+      "acceptedEnglish": [
+        "email"
+      ],
+      "acceptedRussian": [
+        "электронное письмо",
+        "электронная почта",
+        "имейл"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 133,
+      "example": "I send an email to my teacher.",
+      "exampleTranslation": "Я отправляю учителю электронное письмо.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I send an _____ to my teacher.",
+        "acceptedAnswers": [
+          "email"
+        ]
+      }
+    },
+    {
+      "id": "meeting_noun_01",
+      "word": "meeting",
+      "translation": "встреча",
+      "acceptedEnglish": [
+        "meeting"
+      ],
+      "acceptedRussian": [
+        "встреча"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 134,
+      "example": "Our meeting starts at ten.",
+      "exampleTranslation": "Наша встреча начинается в десять.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Our _____ starts at ten.",
+        "acceptedAnswers": [
+          "meeting"
+        ]
+      }
+    },
+    {
+      "id": "office_noun_01",
+      "word": "office",
+      "translation": "офис",
+      "acceptedEnglish": [
+        "office"
+      ],
+      "acceptedRussian": [
+        "офис"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 135,
+      "example": "She works in an office.",
+      "exampleTranslation": "Она работает в офисе.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She works in an _____.",
+        "acceptedAnswers": [
+          "office"
+        ]
+      }
+    },
+    {
+      "id": "job_noun_01",
+      "word": "job",
+      "translation": "работа (должность)",
+      "acceptedEnglish": [
+        "job"
+      ],
+      "acceptedRussian": [
+        "работа (должность)",
+        "должность"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 136,
+      "example": "He has a new job.",
+      "exampleTranslation": "У него новая работа.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He has a new _____.",
+        "acceptedAnswers": [
+          "job"
+        ]
+      }
+    },
+    {
+      "id": "manager_noun_01",
+      "word": "manager",
+      "translation": "руководитель",
+      "acceptedEnglish": [
+        "manager"
+      ],
+      "acceptedRussian": [
+        "руководитель",
+        "менеджер"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 137,
+      "example": "The manager is in the office.",
+      "exampleTranslation": "Руководитель находится в офисе.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is in the office.",
+        "acceptedAnswers": [
+          "manager"
+        ]
+      }
+    },
+    {
+      "id": "doctor_noun_01",
+      "word": "doctor",
+      "translation": "врач",
+      "acceptedEnglish": [
+        "doctor"
+      ],
+      "acceptedRussian": [
+        "врач"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 138,
+      "example": "The doctor is at the hospital.",
+      "exampleTranslation": "Врач находится в больнице.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ is at the hospital.",
+        "acceptedAnswers": [
+          "doctor"
+        ]
+      }
+    },
+    {
+      "id": "nurse_noun_01",
+      "word": "nurse",
+      "translation": "медсестра",
+      "acceptedEnglish": [
+        "nurse"
+      ],
+      "acceptedRussian": [
+        "медсестра",
+        "медицинская сестра"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 139,
+      "example": "The nurse helps the doctor.",
+      "exampleTranslation": "Медсестра помогает врачу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ helps the doctor.",
+        "acceptedAnswers": [
+          "nurse"
+        ]
+      }
+    },
+    {
+      "id": "library_noun_01",
+      "word": "library",
+      "translation": "библиотека",
+      "acceptedEnglish": [
+        "library"
+      ],
+      "acceptedRussian": [
+        "библиотека"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "study",
+      "priority": 140,
+      "example": "I borrow books from the library.",
+      "exampleTranslation": "Я беру книги в библиотеке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I borrow books from the _____.",
+        "acceptedAnswers": [
+          "library"
+        ]
+      }
+    },
+    {
+      "id": "train_noun_01",
+      "word": "train",
+      "translation": "поезд",
+      "acceptedEnglish": [
+        "train"
+      ],
+      "acceptedRussian": [
+        "поезд"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 141,
+      "example": "The train leaves at five.",
+      "exampleTranslation": "Поезд отправляется в пять.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ leaves at five.",
+        "acceptedAnswers": [
+          "train"
+        ]
+      },
+      "image": "images/train_noun_01.webp"
+    },
+    {
+      "id": "plane_noun_01",
+      "word": "plane",
+      "translation": "самолёт",
+      "acceptedEnglish": [
+        "plane"
+      ],
+      "acceptedRussian": [
+        "самолёт",
+        "самолет"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 142,
+      "example": "We travel by plane.",
+      "exampleTranslation": "Мы путешествуем на самолёте.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We travel by _____.",
+        "acceptedAnswers": [
+          "plane"
+        ]
+      },
+      "image": "images/plane_noun_01.webp"
+    },
+    {
+      "id": "bicycle_noun_01",
+      "word": "bicycle",
+      "translation": "велосипед",
+      "acceptedEnglish": [
+        "bicycle",
+        "bike"
+      ],
+      "acceptedRussian": [
+        "велосипед"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 143,
+      "example": "I ride my bicycle to school.",
+      "exampleTranslation": "Я езжу в школу на велосипеде.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I ride my _____ to school.",
+        "acceptedAnswers": [
+          "bicycle",
+          "bike"
+        ]
+      },
+      "image": "images/bicycle_noun_01.webp"
+    },
+    {
+      "id": "taxi_noun_01",
+      "word": "taxi",
+      "translation": "такси",
+      "acceptedEnglish": [
+        "taxi"
+      ],
+      "acceptedRussian": [
+        "такси"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 144,
+      "example": "We take a taxi to the hotel.",
+      "exampleTranslation": "Мы едем в отель на такси.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We take a _____ to the hotel.",
+        "acceptedAnswers": [
+          "taxi"
+        ]
+      },
+      "image": "images/taxi_noun_01.webp"
+    },
+    {
+      "id": "airport_noun_01",
+      "word": "airport",
+      "translation": "аэропорт",
+      "acceptedEnglish": [
+        "airport"
+      ],
+      "acceptedRussian": [
+        "аэропорт"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 145,
+      "example": "We arrive at the airport early.",
+      "exampleTranslation": "Мы приезжаем в аэропорт заранее.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We arrive at the _____ early.",
+        "acceptedAnswers": [
+          "airport"
+        ]
+      }
+    },
+    {
+      "id": "station_noun_01",
+      "word": "station",
+      "translation": "вокзал",
+      "acceptedEnglish": [
+        "station"
+      ],
+      "acceptedRussian": [
+        "вокзал",
+        "станция"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 146,
+      "example": "The train is at the station.",
+      "exampleTranslation": "Поезд на вокзале.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The train is at the _____.",
+        "acceptedAnswers": [
+          "station"
+        ]
+      }
+    },
+    {
+      "id": "hotel_noun_01",
+      "word": "hotel",
+      "translation": "отель",
+      "acceptedEnglish": [
+        "hotel"
+      ],
+      "acceptedRussian": [
+        "отель",
+        "гостиница"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 147,
+      "example": "Our hotel is near the sea.",
+      "exampleTranslation": "Наш отель рядом с морем.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Our _____ is near the sea.",
+        "acceptedAnswers": [
+          "hotel"
+        ]
+      }
+    },
+    {
+      "id": "passport_noun_01",
+      "word": "passport",
+      "translation": "паспорт",
+      "acceptedEnglish": [
+        "passport"
+      ],
+      "acceptedRussian": [
+        "паспорт"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 148,
+      "example": "Please show your passport.",
+      "exampleTranslation": "Пожалуйста, покажите паспорт.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please show your _____.",
+        "acceptedAnswers": [
+          "passport"
+        ]
+      }
+    },
+    {
+      "id": "suitcase_noun_01",
+      "word": "suitcase",
+      "translation": "чемодан",
+      "acceptedEnglish": [
+        "suitcase"
+      ],
+      "acceptedRussian": [
+        "чемодан"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 149,
+      "example": "My clothes are in my suitcase.",
+      "exampleTranslation": "Моя одежда в чемодане.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My clothes are in my _____.",
+        "acceptedAnswers": [
+          "suitcase"
+        ]
+      },
+      "image": "images/suitcase_noun_01.webp"
+    },
+    {
+      "id": "map_noun_01",
+      "word": "map",
+      "translation": "карта (местности)",
+      "acceptedEnglish": [
+        "map"
+      ],
+      "acceptedRussian": [
+        "карта (местности)",
+        "карта местности"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 150,
+      "example": "We look at the map.",
+      "exampleTranslation": "Мы смотрим на карту.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We look at the _____.",
+        "acceptedAnswers": [
+          "map"
+        ]
+      },
+      "image": "images/map_noun_01.webp"
+    },
+    {
+      "id": "street_noun_01",
+      "word": "street",
+      "translation": "улица",
+      "acceptedEnglish": [
+        "street"
+      ],
+      "acceptedRussian": [
+        "улица"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 151,
+      "example": "Our school is on this street.",
+      "exampleTranslation": "Наша школа находится на этой улице.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Our school is on this _____.",
+        "acceptedAnswers": [
+          "street"
+        ]
+      }
+    },
+    {
+      "id": "road_noun_01",
+      "word": "road",
+      "translation": "дорога",
+      "acceptedEnglish": [
+        "road"
+      ],
+      "acceptedRussian": [
+        "дорога"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 152,
+      "example": "The road goes through the village.",
+      "exampleTranslation": "Дорога проходит через деревню.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ goes through the village.",
+        "acceptedAnswers": [
+          "road"
+        ]
+      }
+    },
+    {
+      "id": "bridge_noun_01",
+      "word": "bridge",
+      "translation": "мост",
+      "acceptedEnglish": [
+        "bridge"
+      ],
+      "acceptedRussian": [
+        "мост"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 153,
+      "example": "We walk across the bridge.",
+      "exampleTranslation": "Мы идём по мосту.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We walk across the _____.",
+        "acceptedAnswers": [
+          "bridge"
+        ]
+      }
+    },
+    {
+      "id": "park_noun_01",
+      "word": "park",
+      "translation": "парк",
+      "acceptedEnglish": [
+        "park"
+      ],
+      "acceptedRussian": [
+        "парк"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 154,
+      "example": "We walk in the park.",
+      "exampleTranslation": "Мы гуляем в парке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We walk in the _____.",
+        "acceptedAnswers": [
+          "park"
+        ]
+      }
+    },
+    {
+      "id": "city_noun_01",
+      "word": "city",
+      "translation": "город",
+      "acceptedEnglish": [
+        "city"
+      ],
+      "acceptedRussian": [
+        "город"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 155,
+      "example": "London is a big city.",
+      "exampleTranslation": "Лондон — большой город.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "London is a big _____.",
+        "acceptedAnswers": [
+          "city"
+        ]
+      }
+    },
+    {
+      "id": "village_noun_01",
+      "word": "village",
+      "translation": "деревня",
+      "acceptedEnglish": [
+        "village"
+      ],
+      "acceptedRussian": [
+        "деревня"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 156,
+      "example": "My grandmother lives in a village.",
+      "exampleTranslation": "Моя бабушка живёт в деревне.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My grandmother lives in a _____.",
+        "acceptedAnswers": [
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "country_noun_01",
+      "word": "country",
+      "translation": "страна",
+      "acceptedEnglish": [
+        "country"
+      ],
+      "acceptedRussian": [
+        "страна"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 157,
+      "example": "What country are you from?",
+      "exampleTranslation": "Из какой вы страны?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "What _____ are you from?",
+        "acceptedAnswers": [
+          "country"
+        ]
+      }
+    },
+    {
+      "id": "beach_noun_01",
+      "word": "beach",
+      "translation": "пляж",
+      "acceptedEnglish": [
+        "beach"
+      ],
+      "acceptedRussian": [
+        "пляж"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 158,
+      "example": "We spend the day at the beach.",
+      "exampleTranslation": "Мы проводим день на пляже.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We spend the day at the _____.",
+        "acceptedAnswers": [
+          "beach"
+        ]
+      }
+    },
+    {
+      "id": "market_noun_01",
+      "word": "market",
+      "translation": "рынок",
+      "acceptedEnglish": [
+        "market"
+      ],
+      "acceptedRussian": [
+        "рынок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 159,
+      "example": "I buy vegetables at the market.",
+      "exampleTranslation": "Я покупаю овощи на рынке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I buy vegetables at the _____.",
+        "acceptedAnswers": [
+          "market"
+        ]
+      }
+    },
+    {
+      "id": "restaurant_noun_01",
+      "word": "restaurant",
+      "translation": "ресторан",
+      "acceptedEnglish": [
+        "restaurant"
+      ],
+      "acceptedRussian": [
+        "ресторан"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 160,
+      "example": "We have dinner at a restaurant.",
+      "exampleTranslation": "Мы ужинаем в ресторане.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We have dinner at a _____.",
+        "acceptedAnswers": [
+          "restaurant"
+        ]
+      }
+    },
+    {
+      "id": "menu_noun_01",
+      "word": "menu",
+      "translation": "меню",
+      "acceptedEnglish": [
+        "menu"
+      ],
+      "acceptedRussian": [
+        "меню"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 161,
+      "example": "Can I see the menu, please?",
+      "exampleTranslation": "Можно посмотреть меню, пожалуйста?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Can I see the _____, please?",
+        "acceptedAnswers": [
+          "menu"
+        ]
+      }
+    },
+    {
+      "id": "bill_noun_01",
+      "word": "bill",
+      "translation": "счёт (к оплате)",
+      "acceptedEnglish": [
+        "bill"
+      ],
+      "acceptedRussian": [
+        "счёт (к оплате)",
+        "счёт",
+        "счет"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 162,
+      "example": "Can we have the bill, please?",
+      "exampleTranslation": "Можно нам счёт, пожалуйста?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Can we have the _____, please?",
+        "acceptedAnswers": [
+          "bill"
+        ]
+      }
+    },
+    {
+      "id": "price_noun_01",
+      "word": "price",
+      "translation": "цена",
+      "acceptedEnglish": [
+        "price"
+      ],
+      "acceptedRussian": [
+        "цена"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 163,
+      "example": "What is the price of this bag?",
+      "exampleTranslation": "Какова цена этой сумки?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "What is the _____ of this bag?",
+        "acceptedAnswers": [
+          "price"
+        ]
+      }
+    },
+    {
+      "id": "money_noun_01",
+      "word": "money",
+      "translation": "деньги",
+      "acceptedEnglish": [
+        "money"
+      ],
+      "acceptedRussian": [
+        "деньги"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 164,
+      "example": "I keep my money in my wallet.",
+      "exampleTranslation": "Я храню деньги в кошельке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I keep my _____ in my wallet.",
+        "acceptedAnswers": [
+          "money"
+        ]
+      },
+      "image": "images/money_noun_01.webp"
+    },
+    {
+      "id": "address_noun_01",
+      "word": "address",
+      "translation": "адрес",
+      "acceptedEnglish": [
+        "address"
+      ],
+      "acceptedRussian": [
+        "адрес"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "travel",
+      "priority": 165,
+      "example": "Please write your address here.",
+      "exampleTranslation": "Пожалуйста, напишите свой адрес здесь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please write your _____ here.",
+        "acceptedAnswers": [
+          "address"
+        ]
+      }
+    },
+    {
+      "id": "shirt_noun_01",
+      "word": "shirt",
+      "translation": "рубашка",
+      "acceptedEnglish": [
+        "shirt"
+      ],
+      "acceptedRussian": [
+        "рубашка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 166,
+      "example": "He wears a blue shirt.",
+      "exampleTranslation": "Он носит синюю рубашку.",
+      "imageQuery": "shirt clothing",
+      "cloze": {
+        "sentence": "He wears a blue _____.",
+        "acceptedAnswers": [
+          "shirt"
+        ]
+      },
+      "image": "images/shirt_noun_01.webp"
+    },
+    {
+      "id": "t_shirt_noun_01",
+      "word": "T-shirt",
+      "translation": "футболка",
+      "acceptedEnglish": [
+        "T-shirt"
+      ],
+      "acceptedRussian": [
+        "футболка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 167,
+      "example": "My T-shirt is white.",
+      "exampleTranslation": "Моя футболка белая.",
+      "imageQuery": "plain t shirt",
+      "cloze": {
+        "sentence": "My _____ is white.",
+        "acceptedAnswers": [
+          "T-shirt"
+        ]
+      },
+      "image": "images/t_shirt_noun_01.webp"
+    },
+    {
+      "id": "trousers_noun_01",
+      "word": "trousers",
+      "translation": "брюки",
+      "acceptedEnglish": [
+        "trousers",
+        "pants"
+      ],
+      "acceptedRussian": [
+        "брюки"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 168,
+      "example": "These trousers are too long.",
+      "exampleTranslation": "Эти брюки слишком длинные.",
+      "imageQuery": "trousers",
+      "cloze": {
+        "sentence": "These _____ are too long.",
+        "acceptedAnswers": [
+          "trousers",
+          "pants"
+        ]
+      },
+      "image": "images/trousers_noun_01.webp"
+    },
+    {
+      "id": "jeans_noun_01",
+      "word": "jeans",
+      "translation": "джинсы",
+      "acceptedEnglish": [
+        "jeans"
+      ],
+      "acceptedRussian": [
+        "джинсы"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 169,
+      "example": "I wear jeans at the weekend.",
+      "exampleTranslation": "По выходным я ношу джинсы.",
+      "imageQuery": "jeans",
+      "cloze": {
+        "sentence": "I wear _____ at the weekend.",
+        "acceptedAnswers": [
+          "jeans"
+        ]
+      },
+      "image": "images/jeans_noun_01.webp"
+    },
+    {
+      "id": "dress_noun_01",
+      "word": "dress",
+      "translation": "платье",
+      "acceptedEnglish": [
+        "dress"
+      ],
+      "acceptedRussian": [
+        "платье"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 170,
+      "example": "She wears a red dress.",
+      "exampleTranslation": "Она носит красное платье.",
+      "imageQuery": "dress clothing",
+      "cloze": {
+        "sentence": "She wears a red _____.",
+        "acceptedAnswers": [
+          "dress"
+        ]
+      },
+      "image": "images/dress_noun_01.webp"
+    },
+    {
+      "id": "skirt_noun_01",
+      "word": "skirt",
+      "translation": "юбка",
+      "acceptedEnglish": [
+        "skirt"
+      ],
+      "acceptedRussian": [
+        "юбка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 171,
+      "example": "This skirt is blue.",
+      "exampleTranslation": "Эта юбка синяя.",
+      "imageQuery": "skirt clothing",
+      "cloze": {
+        "sentence": "This _____ is blue.",
+        "acceptedAnswers": [
+          "skirt"
+        ]
+      },
+      "image": "images/skirt_noun_01.webp"
+    },
+    {
+      "id": "coat_noun_01",
+      "word": "coat",
+      "translation": "пальто",
+      "acceptedEnglish": [
+        "coat"
+      ],
+      "acceptedRussian": [
+        "пальто"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 172,
+      "example": "I put on my coat before going out.",
+      "exampleTranslation": "Я надеваю пальто перед выходом.",
+      "imageQuery": "winter coat clothing",
+      "cloze": {
+        "sentence": "I put on my _____ before going out.",
+        "acceptedAnswers": [
+          "coat"
+        ]
+      },
+      "image": "images/coat_noun_01.webp"
+    },
+    {
+      "id": "jacket_noun_01",
+      "word": "jacket",
+      "translation": "куртка",
+      "acceptedEnglish": [
+        "jacket"
+      ],
+      "acceptedRussian": [
+        "куртка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 173,
+      "example": "My jacket has two pockets.",
+      "exampleTranslation": "У моей куртки два кармана.",
+      "imageQuery": "jacket",
+      "cloze": {
+        "sentence": "My _____ has two pockets.",
+        "acceptedAnswers": [
+          "jacket"
+        ]
+      },
+      "image": "images/jacket_noun_01.webp"
+    },
+    {
+      "id": "shoes_noun_01",
+      "word": "shoes",
+      "translation": "туфли",
+      "acceptedEnglish": [
+        "shoes"
+      ],
+      "acceptedRussian": [
+        "туфли",
+        "обувь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 174,
+      "example": "My shoes are near the door.",
+      "exampleTranslation": "Мои туфли возле двери.",
+      "imageQuery": "shoes",
+      "cloze": {
+        "sentence": "My _____ are near the door.",
+        "acceptedAnswers": [
+          "shoes"
+        ]
+      },
+      "image": "images/shoes_noun_01.webp"
+    },
+    {
+      "id": "socks_noun_01",
+      "word": "socks",
+      "translation": "носки",
+      "acceptedEnglish": [
+        "socks"
+      ],
+      "acceptedRussian": [
+        "носки"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 175,
+      "example": "I need a clean pair of socks.",
+      "exampleTranslation": "Мне нужна чистая пара носков.",
+      "imageQuery": "socks",
+      "cloze": {
+        "sentence": "I need a clean pair of _____.",
+        "acceptedAnswers": [
+          "socks"
+        ]
+      },
+      "image": "images/socks_noun_01.webp"
+    },
+    {
+      "id": "hat_noun_01",
+      "word": "hat",
+      "translation": "шляпа",
+      "acceptedEnglish": [
+        "hat"
+      ],
+      "acceptedRussian": [
+        "шляпа"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 176,
+      "example": "She is wearing a hat.",
+      "exampleTranslation": "На ней шляпа.",
+      "imageQuery": "sun hat",
+      "cloze": {
+        "sentence": "She is wearing a _____.",
+        "acceptedAnswers": [
+          "hat"
+        ]
+      },
+      "image": "images/hat_noun_01.webp"
+    },
+    {
+      "id": "cap_noun_01",
+      "word": "cap",
+      "translation": "кепка",
+      "acceptedEnglish": [
+        "cap"
+      ],
+      "acceptedRussian": [
+        "кепка"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 177,
+      "example": "He wears a cap in the sun.",
+      "exampleTranslation": "На солнце он носит кепку.",
+      "imageQuery": "baseball cap",
+      "cloze": {
+        "sentence": "He wears a _____ in the sun.",
+        "acceptedAnswers": [
+          "cap"
+        ]
+      }
+    },
+    {
+      "id": "scarf_noun_01",
+      "word": "scarf",
+      "translation": "шарф",
+      "acceptedEnglish": [
+        "scarf"
+      ],
+      "acceptedRussian": [
+        "шарф"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 178,
+      "example": "I wear a scarf when it is cold.",
+      "exampleTranslation": "Я ношу шарф, когда холодно.",
+      "imageQuery": "scarf",
+      "cloze": {
+        "sentence": "I wear a _____ when it is cold.",
+        "acceptedAnswers": [
+          "scarf"
+        ]
+      },
+      "image": "images/scarf_noun_01.webp"
+    },
+    {
+      "id": "gloves_noun_01",
+      "word": "gloves",
+      "translation": "перчатки",
+      "acceptedEnglish": [
+        "gloves"
+      ],
+      "acceptedRussian": [
+        "перчатки"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 179,
+      "example": "My gloves keep my hands warm.",
+      "exampleTranslation": "В перчатках моим рукам тепло.",
+      "imageQuery": "gloves",
+      "cloze": {
+        "sentence": "My _____ keep my hands warm.",
+        "acceptedAnswers": [
+          "gloves"
+        ]
+      },
+      "image": "images/gloves_noun_01.webp"
+    },
+    {
+      "id": "sweater_noun_01",
+      "word": "sweater",
+      "translation": "свитер",
+      "acceptedEnglish": [
+        "sweater",
+        "jumper"
+      ],
+      "acceptedRussian": [
+        "свитер"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 180,
+      "example": "This sweater is warm.",
+      "exampleTranslation": "Этот свитер тёплый.",
+      "imageQuery": "sweater",
+      "cloze": {
+        "sentence": "This _____ is warm.",
+        "acceptedAnswers": [
+          "sweater",
+          "jumper"
+        ]
+      },
+      "image": "images/sweater_noun_01.webp"
+    },
+    {
+      "id": "boots_noun_01",
+      "word": "boots",
+      "translation": "сапоги",
+      "acceptedEnglish": [
+        "boots"
+      ],
+      "acceptedRussian": [
+        "сапоги"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 181,
+      "example": "I wear boots in winter.",
+      "exampleTranslation": "Зимой я ношу сапоги.",
+      "imageQuery": "winter boots",
+      "cloze": {
+        "sentence": "I wear _____ in winter.",
+        "acceptedAnswers": [
+          "boots"
+        ]
+      },
+      "image": "images/boots_noun_01.webp"
+    },
+    {
+      "id": "belt_noun_01",
+      "word": "belt",
+      "translation": "ремень",
+      "acceptedEnglish": [
+        "belt"
+      ],
+      "acceptedRussian": [
+        "ремень"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 182,
+      "example": "This belt is brown.",
+      "exampleTranslation": "Этот ремень коричневый.",
+      "imageQuery": "belt",
+      "cloze": {
+        "sentence": "This _____ is brown.",
+        "acceptedAnswers": [
+          "belt"
+        ]
+      },
+      "image": "images/belt_noun_01.webp"
+    },
+    {
+      "id": "pocket_noun_01",
+      "word": "pocket",
+      "translation": "карман",
+      "acceptedEnglish": [
+        "pocket"
+      ],
+      "acceptedRussian": [
+        "карман"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 183,
+      "example": "My key is in my pocket.",
+      "exampleTranslation": "Мой ключ в кармане.",
+      "imageQuery": "clothing pocket",
+      "cloze": {
+        "sentence": "My key is in my _____.",
+        "acceptedAnswers": [
+          "pocket"
+        ]
+      },
+      "image": "images/pocket_noun_01.webp"
+    },
+    {
+      "id": "umbrella_noun_01",
+      "word": "umbrella",
+      "translation": "зонт",
+      "acceptedEnglish": [
+        "umbrella"
+      ],
+      "acceptedRussian": [
+        "зонт"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 184,
+      "example": "Take an umbrella because it is raining.",
+      "exampleTranslation": "Возьми зонт, потому что идёт дождь.",
+      "imageQuery": "umbrella",
+      "cloze": {
+        "sentence": "Take an _____ because it is raining.",
+        "acceptedAnswers": [
+          "umbrella"
+        ]
+      },
+      "image": "images/umbrella_noun_01.webp"
+    },
+    {
+      "id": "glasses_noun_01",
+      "word": "glasses",
+      "translation": "очки",
+      "acceptedEnglish": [
+        "glasses"
+      ],
+      "acceptedRussian": [
+        "очки"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "clothes",
+      "priority": 185,
+      "example": "I wear glasses when I read.",
+      "exampleTranslation": "Я надеваю очки, когда читаю.",
+      "imageQuery": "eyeglasses spectacles",
+      "cloze": {
+        "sentence": "I wear _____ when I read.",
+        "acceptedAnswers": [
+          "glasses"
+        ]
+      },
+      "image": "images/glasses_noun_01.webp"
+    },
+    {
+      "id": "head_noun_01",
+      "word": "head",
+      "translation": "голова",
+      "acceptedEnglish": [
+        "head"
+      ],
+      "acceptedRussian": [
+        "голова"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 186,
+      "example": "Put a hat on your head.",
+      "exampleTranslation": "Надень шляпу на голову.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Put a hat on your _____.",
+        "acceptedAnswers": [
+          "head"
+        ]
+      }
+    },
+    {
+      "id": "face_noun_01",
+      "word": "face",
+      "translation": "лицо",
+      "acceptedEnglish": [
+        "face"
+      ],
+      "acceptedRussian": [
+        "лицо"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 187,
+      "example": "I wash my face in the morning.",
+      "exampleTranslation": "Утром я умываюсь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I wash my _____ in the morning.",
+        "acceptedAnswers": [
+          "face"
+        ]
+      },
+      "image": "images/face_noun_01.webp"
+    },
+    {
+      "id": "eye_noun_01",
+      "word": "eye",
+      "translation": "глаз",
+      "acceptedEnglish": [
+        "eye"
+      ],
+      "acceptedRussian": [
+        "глаз"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 188,
+      "example": "She has something in her eye.",
+      "exampleTranslation": "Ей что-то попало в глаз.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She has something in her _____.",
+        "acceptedAnswers": [
+          "eye"
+        ]
+      },
+      "image": "images/eye_noun_01.webp"
+    },
+    {
+      "id": "ear_noun_01",
+      "word": "ear",
+      "translation": "ухо",
+      "acceptedEnglish": [
+        "ear"
+      ],
+      "acceptedRussian": [
+        "ухо"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 189,
+      "example": "He puts the phone to his ear.",
+      "exampleTranslation": "Он подносит телефон к уху.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He puts the phone to his _____.",
+        "acceptedAnswers": [
+          "ear"
+        ]
+      },
+      "image": "images/ear_noun_01.webp"
+    },
+    {
+      "id": "nose_noun_01",
+      "word": "nose",
+      "translation": "нос",
+      "acceptedEnglish": [
+        "nose"
+      ],
+      "acceptedRussian": [
+        "нос"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 190,
+      "example": "The rabbit has a small nose.",
+      "exampleTranslation": "У кролика маленький нос.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The rabbit has a small _____.",
+        "acceptedAnswers": [
+          "nose"
+        ]
+      },
+      "image": "images/nose_noun_01.webp"
+    },
+    {
+      "id": "mouth_noun_01",
+      "word": "mouth",
+      "translation": "рот",
+      "acceptedEnglish": [
+        "mouth"
+      ],
+      "acceptedRussian": [
+        "рот"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 191,
+      "example": "Please open your mouth.",
+      "exampleTranslation": "Пожалуйста, откройте рот.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please open your _____.",
+        "acceptedAnswers": [
+          "mouth"
+        ]
+      },
+      "image": "images/mouth_noun_01.webp"
+    },
+    {
+      "id": "tooth_noun_01",
+      "word": "tooth",
+      "translation": "зуб",
+      "acceptedEnglish": [
+        "tooth"
+      ],
+      "acceptedRussian": [
+        "зуб",
+        "зуб"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 192,
+      "example": "I have a loose tooth.",
+      "exampleTranslation": "У меня шатается зуб.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I have a loose _____.",
+        "acceptedAnswers": [
+          "tooth"
+        ]
+      },
+      "image": "images/tooth_noun_01.webp"
+    },
+    {
+      "id": "hair_noun_01",
+      "word": "hair",
+      "translation": "волосы",
+      "acceptedEnglish": [
+        "hair"
+      ],
+      "acceptedRussian": [
+        "волосы"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 193,
+      "example": "Her hair is long.",
+      "exampleTranslation": "У неё длинные волосы.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Her _____ is long.",
+        "acceptedAnswers": [
+          "hair"
+        ]
+      },
+      "image": "images/hair_noun_01.webp"
+    },
+    {
+      "id": "arm_noun_01",
+      "word": "arm",
+      "translation": "рука (от плеча до кисти)",
+      "acceptedEnglish": [
+        "arm"
+      ],
+      "acceptedRussian": [
+        "рука (от плеча до кисти)",
+        "рука от плеча до кисти"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 194,
+      "example": "He raises his arm to ask a question.",
+      "exampleTranslation": "Он поднимает руку, чтобы задать вопрос.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He raises his _____ to ask a question.",
+        "acceptedAnswers": [
+          "arm"
+        ]
+      },
+      "image": "images/arm_noun_01.webp"
+    },
+    {
+      "id": "hand_noun_01",
+      "word": "hand",
+      "translation": "кисть руки",
+      "acceptedEnglish": [
+        "hand"
+      ],
+      "acceptedRussian": [
+        "кисть руки",
+        "кисть"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 195,
+      "example": "There is a pen in my hand.",
+      "exampleTranslation": "У меня в руке ручка.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There is a pen in my _____.",
+        "acceptedAnswers": [
+          "hand"
+        ]
+      },
+      "image": "images/hand_noun_01.webp"
+    },
+    {
+      "id": "finger_noun_01",
+      "word": "finger",
+      "translation": "палец руки",
+      "acceptedEnglish": [
+        "finger"
+      ],
+      "acceptedRussian": [
+        "палец руки"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 196,
+      "example": "She points at the word with her finger.",
+      "exampleTranslation": "Она указывает пальцем на слово.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She points at the word with her _____.",
+        "acceptedAnswers": [
+          "finger"
+        ]
+      },
+      "image": "images/finger_noun_01.webp"
+    },
+    {
+      "id": "leg_noun_01",
+      "word": "leg",
+      "translation": "нога",
+      "acceptedEnglish": [
+        "leg"
+      ],
+      "acceptedRussian": [
+        "нога"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 197,
+      "example": "The dog has hurt its leg.",
+      "exampleTranslation": "Собака повредила ногу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The dog has hurt its _____.",
+        "acceptedAnswers": [
+          "leg"
+        ]
+      },
+      "image": "images/leg_noun_01.webp"
+    },
+    {
+      "id": "foot_noun_01",
+      "word": "foot",
+      "translation": "ступня",
+      "acceptedEnglish": [
+        "foot"
+      ],
+      "acceptedRussian": [
+        "ступня",
+        "стопа"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 198,
+      "example": "My left foot is cold.",
+      "exampleTranslation": "Моя левая ступня замёрзла.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My left _____ is cold.",
+        "acceptedAnswers": [
+          "foot"
+        ]
+      },
+      "image": "images/foot_noun_01.webp"
+    },
+    {
+      "id": "back_noun_01",
+      "word": "back",
+      "translation": "спина",
+      "acceptedEnglish": [
+        "back"
+      ],
+      "acceptedRussian": [
+        "спина"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 199,
+      "example": "He carries a bag on his back.",
+      "exampleTranslation": "Он несёт сумку на спине.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He carries a bag on his _____.",
+        "acceptedAnswers": [
+          "back"
+        ]
+      }
+    },
+    {
+      "id": "stomach_noun_01",
+      "word": "stomach",
+      "translation": "живот",
+      "acceptedEnglish": [
+        "stomach"
+      ],
+      "acceptedRussian": [
+        "живот",
+        "желудок"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 200,
+      "example": "My stomach hurts.",
+      "exampleTranslation": "У меня болит живот.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My _____ hurts.",
+        "acceptedAnswers": [
+          "stomach"
+        ]
+      },
+      "image": "images/stomach_noun_01.webp"
+    },
+    {
+      "id": "heart_noun_01",
+      "word": "heart",
+      "translation": "сердце",
+      "acceptedEnglish": [
+        "heart"
+      ],
+      "acceptedRussian": [
+        "сердце"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 201,
+      "example": "Your heart beats all day and night.",
+      "exampleTranslation": "Ваше сердце бьётся днём и ночью.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Your _____ beats all day and night.",
+        "acceptedAnswers": [
+          "heart"
+        ]
+      }
+    },
+    {
+      "id": "knee_noun_01",
+      "word": "knee",
+      "translation": "колено",
+      "acceptedEnglish": [
+        "knee"
+      ],
+      "acceptedRussian": [
+        "колено"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 202,
+      "example": "He has a mark on his knee.",
+      "exampleTranslation": "У него отметина на колене.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He has a mark on his _____.",
+        "acceptedAnswers": [
+          "knee"
+        ]
+      },
+      "image": "images/knee_noun_01.webp"
+    },
+    {
+      "id": "shoulder_noun_01",
+      "word": "shoulder",
+      "translation": "плечо",
+      "acceptedEnglish": [
+        "shoulder"
+      ],
+      "acceptedRussian": [
+        "плечо"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 203,
+      "example": "She carries a bag on her shoulder.",
+      "exampleTranslation": "Она несёт сумку на плече.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She carries a bag on her _____.",
+        "acceptedAnswers": [
+          "shoulder"
+        ]
+      },
+      "image": "images/shoulder_noun_01.webp"
+    },
+    {
+      "id": "neck_noun_01",
+      "word": "neck",
+      "translation": "шея",
+      "acceptedEnglish": [
+        "neck"
+      ],
+      "acceptedRussian": [
+        "шея"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 204,
+      "example": "I wear a scarf around my neck.",
+      "exampleTranslation": "Я оборачиваю шарф вокруг шеи.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I wear a scarf around my _____.",
+        "acceptedAnswers": [
+          "neck"
+        ]
+      },
+      "image": "images/neck_noun_01.webp"
+    },
+    {
+      "id": "body_noun_01",
+      "word": "body",
+      "translation": "тело",
+      "acceptedEnglish": [
+        "body"
+      ],
+      "acceptedRussian": [
+        "тело"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "body",
+      "priority": 205,
+      "example": "Exercise is good for your body.",
+      "exampleTranslation": "Физические упражнения полезны для тела.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Exercise is good for your _____.",
+        "acceptedAnswers": [
+          "body"
+        ]
+      }
+    },
+    {
+      "id": "go_verb_01",
+      "word": "go",
+      "translation": "идти",
+      "acceptedEnglish": [
+        "go"
+      ],
+      "acceptedRussian": [
+        "идти"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 206,
+      "example": "I go to school every day.",
+      "exampleTranslation": "Я хожу в школу каждый день.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ to school every day.",
+        "acceptedAnswers": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "come_verb_01",
+      "word": "come",
+      "translation": "приходить",
+      "acceptedEnglish": [
+        "come"
+      ],
+      "acceptedRussian": [
+        "приходить"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 207,
+      "example": "Please come to my house tomorrow.",
+      "exampleTranslation": "Пожалуйста, приходи ко мне домой завтра.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please _____ to my house tomorrow.",
+        "acceptedAnswers": [
+          "come"
+        ]
+      }
+    },
+    {
+      "id": "get_verb_01",
+      "word": "get",
+      "translation": "получать",
+      "acceptedEnglish": [
+        "get"
+      ],
+      "acceptedRussian": [
+        "получать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 208,
+      "example": "I get an email every morning.",
+      "exampleTranslation": "Каждое утро я получаю электронное письмо.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ an email every morning.",
+        "acceptedAnswers": [
+          "get"
+        ]
+      }
+    },
+    {
+      "id": "give_verb_01",
+      "word": "give",
+      "translation": "давать",
+      "acceptedEnglish": [
+        "give"
+      ],
+      "acceptedRussian": [
+        "давать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 209,
+      "example": "I give the book to my friend.",
+      "exampleTranslation": "Я даю книгу другу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ the book to my friend.",
+        "acceptedAnswers": [
+          "give"
+        ]
+      }
+    },
+    {
+      "id": "take_verb_01",
+      "word": "take",
+      "translation": "брать",
+      "acceptedEnglish": [
+        "take"
+      ],
+      "acceptedRussian": [
+        "брать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 210,
+      "example": "Please take a pen.",
+      "exampleTranslation": "Пожалуйста, возьми ручку.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please _____ a pen.",
+        "acceptedAnswers": [
+          "take"
+        ]
+      }
+    },
+    {
+      "id": "make_verb_01",
+      "word": "make",
+      "translation": "делать (создавать)",
+      "acceptedEnglish": [
+        "make"
+      ],
+      "acceptedRussian": [
+        "делать (создавать)",
+        "создавать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 211,
+      "example": "I make a sandwich for lunch.",
+      "exampleTranslation": "Я делаю бутерброд на обед.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ a sandwich for lunch.",
+        "acceptedAnswers": [
+          "make"
+        ]
+      }
+    },
+    {
+      "id": "do_verb_01",
+      "word": "do",
+      "translation": "делать (выполнять)",
+      "acceptedEnglish": [
+        "do"
+      ],
+      "acceptedRussian": [
+        "делать (выполнять)",
+        "выполнять"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 212,
+      "example": "I do my homework after lunch.",
+      "exampleTranslation": "Я делаю домашнее задание после обеда.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ my homework after lunch.",
+        "acceptedAnswers": [
+          "do"
+        ]
+      }
+    },
+    {
+      "id": "have_verb_01",
+      "word": "have",
+      "translation": "иметь",
+      "acceptedEnglish": [
+        "have"
+      ],
+      "acceptedRussian": [
+        "иметь"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 213,
+      "example": "I have a small dog.",
+      "exampleTranslation": "У меня есть маленькая собака.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ a small dog.",
+        "acceptedAnswers": [
+          "have"
+        ]
+      }
+    },
+    {
+      "id": "want_verb_01",
+      "word": "want",
+      "translation": "хотеть",
+      "acceptedEnglish": [
+        "want"
+      ],
+      "acceptedRussian": [
+        "хотеть"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 214,
+      "example": "I want a glass of water.",
+      "exampleTranslation": "Я хочу стакан воды.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ a glass of water.",
+        "acceptedAnswers": [
+          "want"
+        ]
+      }
+    },
+    {
+      "id": "need_verb_01",
+      "word": "need",
+      "translation": "нуждаться",
+      "acceptedEnglish": [
+        "need"
+      ],
+      "acceptedRussian": [
+        "нуждаться",
+        "нужно"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 215,
+      "example": "I need some help.",
+      "exampleTranslation": "Мне нужна помощь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ some help.",
+        "acceptedAnswers": [
+          "need"
+        ]
+      }
+    },
+    {
+      "id": "like_verb_01",
+      "word": "like",
+      "translation": "нравиться",
+      "acceptedEnglish": [
+        "like"
+      ],
+      "acceptedRussian": [
+        "нравиться"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 216,
+      "example": "I like this song.",
+      "exampleTranslation": "Мне нравится эта песня.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ this song.",
+        "acceptedAnswers": [
+          "like"
+        ]
+      }
+    },
+    {
+      "id": "love_verb_01",
+      "word": "love",
+      "translation": "любить",
+      "acceptedEnglish": [
+        "love"
+      ],
+      "acceptedRussian": [
+        "любить"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 217,
+      "example": "I love my family.",
+      "exampleTranslation": "Я люблю свою семью.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ my family.",
+        "acceptedAnswers": [
+          "love"
+        ]
+      }
+    },
+    {
+      "id": "see_verb_01",
+      "word": "see",
+      "translation": "видеть",
+      "acceptedEnglish": [
+        "see"
+      ],
+      "acceptedRussian": [
+        "видеть"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 218,
+      "example": "I can see the sea.",
+      "exampleTranslation": "Я вижу море.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I can _____ the sea.",
+        "acceptedAnswers": [
+          "see"
+        ]
+      }
+    },
+    {
+      "id": "look_verb_01",
+      "word": "look",
+      "translation": "смотреть",
+      "acceptedEnglish": [
+        "look"
+      ],
+      "acceptedRussian": [
+        "смотреть"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 219,
+      "example": "Look at this picture.",
+      "exampleTranslation": "Посмотри на эту картину.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ at this picture.",
+        "acceptedAnswers": [
+          "look"
+        ]
+      }
+    },
+    {
+      "id": "watch_verb_01",
+      "word": "watch",
+      "translation": "смотреть (наблюдать)",
+      "acceptedEnglish": [
+        "watch"
+      ],
+      "acceptedRussian": [
+        "смотреть (наблюдать)",
+        "наблюдать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 220,
+      "example": "We watch a film on Friday.",
+      "exampleTranslation": "В пятницу мы смотрим фильм.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We _____ a film on Friday.",
+        "acceptedAnswers": [
+          "watch"
+        ]
+      }
+    },
+    {
+      "id": "listen_verb_01",
+      "word": "listen",
+      "translation": "слушать",
+      "acceptedEnglish": [
+        "listen"
+      ],
+      "acceptedRussian": [
+        "слушать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 221,
+      "example": "I listen to music on the bus.",
+      "exampleTranslation": "Я слушаю музыку в автобусе.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ to music on the bus.",
+        "acceptedAnswers": [
+          "listen"
+        ]
+      }
+    },
+    {
+      "id": "speak_verb_01",
+      "word": "speak",
+      "translation": "говорить (на языке)",
+      "acceptedEnglish": [
+        "speak"
+      ],
+      "acceptedRussian": [
+        "говорить (на языке)",
+        "разговаривать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 222,
+      "example": "I speak English at school.",
+      "exampleTranslation": "В школе я говорю по-английски.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ English at school.",
+        "acceptedAnswers": [
+          "speak"
+        ]
+      }
+    },
+    {
+      "id": "say_verb_01",
+      "word": "say",
+      "translation": "сказать",
+      "acceptedEnglish": [
+        "say"
+      ],
+      "acceptedRussian": [
+        "сказать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 223,
+      "example": "Please say your name.",
+      "exampleTranslation": "Пожалуйста, скажите своё имя.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please _____ your name.",
+        "acceptedAnswers": [
+          "say"
+        ]
+      }
+    },
+    {
+      "id": "ask_verb_01",
+      "word": "ask",
+      "translation": "спрашивать",
+      "acceptedEnglish": [
+        "ask"
+      ],
+      "acceptedRussian": [
+        "спрашивать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 224,
+      "example": "I ask the teacher a question.",
+      "exampleTranslation": "Я задаю учителю вопрос.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ the teacher a question.",
+        "acceptedAnswers": [
+          "ask"
+        ]
+      }
+    },
+    {
+      "id": "help_verb_01",
+      "word": "help",
+      "translation": "помогать",
+      "acceptedEnglish": [
+        "help"
+      ],
+      "acceptedRussian": [
+        "помогать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 225,
+      "example": "I help my mother in the kitchen.",
+      "exampleTranslation": "Я помогаю маме на кухне.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ my mother in the kitchen.",
+        "acceptedAnswers": [
+          "help"
+        ]
+      }
+    },
+    {
+      "id": "play_verb_01",
+      "word": "play",
+      "translation": "играть",
+      "acceptedEnglish": [
+        "play"
+      ],
+      "acceptedRussian": [
+        "играть"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 226,
+      "example": "We play in the park.",
+      "exampleTranslation": "Мы играем в парке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We _____ in the park.",
+        "acceptedAnswers": [
+          "play"
+        ]
+      }
+    },
+    {
+      "id": "learn_verb_01",
+      "word": "learn",
+      "translation": "учиться (осваивать)",
+      "acceptedEnglish": [
+        "learn"
+      ],
+      "acceptedRussian": [
+        "учиться (осваивать)",
+        "изучать",
+        "осваивать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 227,
+      "example": "I learn a new word every day.",
+      "exampleTranslation": "Я учу новое слово каждый день.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ a new word every day.",
+        "acceptedAnswers": [
+          "learn"
+        ]
+      }
+    },
+    {
+      "id": "cook_verb_01",
+      "word": "cook",
+      "translation": "готовить еду",
+      "acceptedEnglish": [
+        "cook"
+      ],
+      "acceptedRussian": [
+        "готовить еду",
+        "готовить"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 228,
+      "example": "I cook dinner at home.",
+      "exampleTranslation": "Я готовлю ужин дома.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I _____ dinner at home.",
+        "acceptedAnswers": [
+          "cook"
+        ]
+      }
+    },
+    {
+      "id": "buy_verb_01",
+      "word": "buy",
+      "translation": "покупать",
+      "acceptedEnglish": [
+        "buy"
+      ],
+      "acceptedRussian": [
+        "покупать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 229,
+      "example": "We buy food on Saturday.",
+      "exampleTranslation": "Мы покупаем еду в субботу.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We _____ food on Saturday.",
+        "acceptedAnswers": [
+          "buy"
+        ]
+      }
+    },
+    {
+      "id": "sell_verb_01",
+      "word": "sell",
+      "translation": "продавать",
+      "acceptedEnglish": [
+        "sell"
+      ],
+      "acceptedRussian": [
+        "продавать"
+      ],
+      "partOfSpeech": "verb",
+      "level": "A1",
+      "category": "actions",
+      "priority": 230,
+      "example": "They sell fresh bread here.",
+      "exampleTranslation": "Здесь продают свежий хлеб.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "They _____ fresh bread here.",
+        "acceptedAnswers": [
+          "sell"
+        ]
+      }
+    },
+    {
+      "id": "good_adjective_01",
+      "word": "good",
+      "translation": "хороший",
+      "acceptedEnglish": [
+        "good"
+      ],
+      "acceptedRussian": [
+        "хороший"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 231,
+      "example": "This is a good book.",
+      "exampleTranslation": "Это хорошая книга.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This is a _____ book.",
+        "acceptedAnswers": [
+          "good"
+        ]
+      }
+    },
+    {
+      "id": "bad_adjective_01",
+      "word": "bad",
+      "translation": "плохой",
+      "acceptedEnglish": [
+        "bad"
+      ],
+      "acceptedRussian": [
+        "плохой"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 232,
+      "example": "We had bad weather yesterday.",
+      "exampleTranslation": "Вчера была плохая погода.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We had _____ weather yesterday.",
+        "acceptedAnswers": [
+          "bad"
+        ]
+      }
+    },
+    {
+      "id": "new_adjective_01",
+      "word": "new",
+      "translation": "новый",
+      "acceptedEnglish": [
+        "new"
+      ],
+      "acceptedRussian": [
+        "новый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 233,
+      "example": "I have a new phone.",
+      "exampleTranslation": "У меня новый телефон.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I have a _____ phone.",
+        "acceptedAnswers": [
+          "new"
+        ]
+      }
+    },
+    {
+      "id": "old_adjective_01",
+      "word": "old",
+      "translation": "старый",
+      "acceptedEnglish": [
+        "old"
+      ],
+      "acceptedRussian": [
+        "старый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 234,
+      "example": "This is an old house.",
+      "exampleTranslation": "Это старый дом.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This is an _____ house.",
+        "acceptedAnswers": [
+          "old"
+        ]
+      }
+    },
+    {
+      "id": "young_adjective_01",
+      "word": "young",
+      "translation": "молодой",
+      "acceptedEnglish": [
+        "young"
+      ],
+      "acceptedRussian": [
+        "молодой"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 235,
+      "example": "The young teacher is very kind.",
+      "exampleTranslation": "Молодой учитель очень добрый.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The _____ teacher is very kind.",
+        "acceptedAnswers": [
+          "young"
+        ]
+      }
+    },
+    {
+      "id": "hot_adjective_01",
+      "word": "hot",
+      "translation": "горячий",
+      "acceptedEnglish": [
+        "hot"
+      ],
+      "acceptedRussian": [
+        "горячий"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 236,
+      "example": "Be careful, the tea is hot.",
+      "exampleTranslation": "Осторожно, чай горячий.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Be careful, the tea is _____.",
+        "acceptedAnswers": [
+          "hot"
+        ]
+      }
+    },
+    {
+      "id": "cold_adjective_01",
+      "word": "cold",
+      "translation": "холодный",
+      "acceptedEnglish": [
+        "cold"
+      ],
+      "acceptedRussian": [
+        "холодный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 237,
+      "example": "The water is cold.",
+      "exampleTranslation": "Вода холодная.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The water is _____.",
+        "acceptedAnswers": [
+          "cold"
+        ]
+      }
+    },
+    {
+      "id": "warm_adjective_01",
+      "word": "warm",
+      "translation": "тёплый",
+      "acceptedEnglish": [
+        "warm"
+      ],
+      "acceptedRussian": [
+        "тёплый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 238,
+      "example": "This coat is warm.",
+      "exampleTranslation": "Это пальто тёплое.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This coat is _____.",
+        "acceptedAnswers": [
+          "warm"
+        ]
+      }
+    },
+    {
+      "id": "long_adjective_01",
+      "word": "long",
+      "translation": "длинный",
+      "acceptedEnglish": [
+        "long"
+      ],
+      "acceptedRussian": [
+        "длинный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 239,
+      "example": "This is a long road.",
+      "exampleTranslation": "Это длинная дорога.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This is a _____ road.",
+        "acceptedAnswers": [
+          "long"
+        ]
+      }
+    },
+    {
+      "id": "short_adjective_01",
+      "word": "short",
+      "translation": "короткий",
+      "acceptedEnglish": [
+        "short"
+      ],
+      "acceptedRussian": [
+        "короткий"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 240,
+      "example": "Her hair is short.",
+      "exampleTranslation": "У неё короткие волосы.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Her hair is _____.",
+        "acceptedAnswers": [
+          "short"
+        ]
+      }
+    },
+    {
+      "id": "easy_adjective_01",
+      "word": "easy",
+      "translation": "лёгкий (несложный)",
+      "acceptedEnglish": [
+        "easy"
+      ],
+      "acceptedRussian": [
+        "лёгкий (несложный)",
+        "несложный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 241,
+      "example": "This question is easy.",
+      "exampleTranslation": "Этот вопрос лёгкий.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This question is _____.",
+        "acceptedAnswers": [
+          "easy"
+        ]
+      }
+    },
+    {
+      "id": "difficult_adjective_01",
+      "word": "difficult",
+      "translation": "трудный",
+      "acceptedEnglish": [
+        "difficult"
+      ],
+      "acceptedRussian": [
+        "трудный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 242,
+      "example": "This word is difficult to spell.",
+      "exampleTranslation": "Это слово трудно написать правильно.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This word is _____ to spell.",
+        "acceptedAnswers": [
+          "difficult"
+        ]
+      }
+    },
+    {
+      "id": "beautiful_adjective_01",
+      "word": "beautiful",
+      "translation": "красивый",
+      "acceptedEnglish": [
+        "beautiful"
+      ],
+      "acceptedRussian": [
+        "красивый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 243,
+      "example": "What a beautiful flower!",
+      "exampleTranslation": "Какой красивый цветок!",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "What a _____ flower!",
+        "acceptedAnswers": [
+          "beautiful"
+        ]
+      }
+    },
+    {
+      "id": "tired_adjective_01",
+      "word": "tired",
+      "translation": "уставший",
+      "acceptedEnglish": [
+        "tired"
+      ],
+      "acceptedRussian": [
+        "уставший"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 244,
+      "example": "I am tired after work.",
+      "exampleTranslation": "Я устал после работы.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I am _____ after work.",
+        "acceptedAnswers": [
+          "tired"
+        ]
+      }
+    },
+    {
+      "id": "hungry_adjective_01",
+      "word": "hungry",
+      "translation": "голодный",
+      "acceptedEnglish": [
+        "hungry"
+      ],
+      "acceptedRussian": [
+        "голодный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 245,
+      "example": "I am hungry before lunch.",
+      "exampleTranslation": "Перед обедом я голоден.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I am _____ before lunch.",
+        "acceptedAnswers": [
+          "hungry"
+        ]
+      }
+    },
+    {
+      "id": "thirsty_adjective_01",
+      "word": "thirsty",
+      "translation": "испытывающий жажду",
+      "acceptedEnglish": [
+        "thirsty"
+      ],
+      "acceptedRussian": [
+        "испытывающий жажду",
+        "хочет пить",
+        "хотеть пить"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 246,
+      "example": "I am thirsty after a long walk.",
+      "exampleTranslation": "После долгой прогулки я хочу пить.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I am _____ after a long walk.",
+        "acceptedAnswers": [
+          "thirsty"
+        ]
+      }
+    },
+    {
+      "id": "sad_adjective_01",
+      "word": "sad",
+      "translation": "грустный",
+      "acceptedEnglish": [
+        "sad"
+      ],
+      "acceptedRussian": [
+        "грустный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 247,
+      "example": "She is sad because her friend is away.",
+      "exampleTranslation": "Ей грустно, потому что её друг уехал.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She is _____ because her friend is away.",
+        "acceptedAnswers": [
+          "sad"
+        ]
+      }
+    },
+    {
+      "id": "angry_adjective_01",
+      "word": "angry",
+      "translation": "сердитый",
+      "acceptedEnglish": [
+        "angry"
+      ],
+      "acceptedRussian": [
+        "сердитый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 248,
+      "example": "He is angry about the broken window.",
+      "exampleTranslation": "Он сердится из-за разбитого окна.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "He is _____ about the broken window.",
+        "acceptedAnswers": [
+          "angry"
+        ]
+      }
+    },
+    {
+      "id": "fast_adjective_01",
+      "word": "fast",
+      "translation": "быстрый",
+      "acceptedEnglish": [
+        "fast"
+      ],
+      "acceptedRussian": [
+        "быстрый"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 249,
+      "example": "This is a fast train.",
+      "exampleTranslation": "Это быстрый поезд.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This is a _____ train.",
+        "acceptedAnswers": [
+          "fast"
+        ]
+      }
+    },
+    {
+      "id": "slow_adjective_01",
+      "word": "slow",
+      "translation": "медленный",
+      "acceptedEnglish": [
+        "slow"
+      ],
+      "acceptedRussian": [
+        "медленный"
+      ],
+      "partOfSpeech": "adjective",
+      "level": "A1",
+      "category": "everyday",
+      "priority": 250,
+      "example": "The bus is slow today.",
+      "exampleTranslation": "Сегодня автобус едет медленно.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The bus is _____ today.",
+        "acceptedAnswers": [
+          "slow"
+        ]
+      }
+    },
+    {
+      "id": "today_noun_01",
+      "word": "today",
+      "translation": "сегодня",
+      "acceptedEnglish": [
+        "today"
+      ],
+      "acceptedRussian": [
+        "сегодня"
+      ],
+      "partOfSpeech": "adverb",
+      "level": "A1",
+      "category": "time",
+      "priority": 251,
+      "example": "I am at home today.",
+      "exampleTranslation": "Сегодня я дома.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I am at home _____.",
+        "acceptedAnswers": [
+          "today"
+        ]
+      }
+    },
+    {
+      "id": "tomorrow_noun_01",
+      "word": "tomorrow",
+      "translation": "завтра",
+      "acceptedEnglish": [
+        "tomorrow"
+      ],
+      "acceptedRussian": [
+        "завтра"
+      ],
+      "partOfSpeech": "adverb",
+      "level": "A1",
+      "category": "time",
+      "priority": 252,
+      "example": "We have a lesson tomorrow.",
+      "exampleTranslation": "Завтра у нас урок.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We have a lesson _____.",
+        "acceptedAnswers": [
+          "tomorrow"
+        ]
+      }
+    },
+    {
+      "id": "yesterday_noun_01",
+      "word": "yesterday",
+      "translation": "вчера",
+      "acceptedEnglish": [
+        "yesterday"
+      ],
+      "acceptedRussian": [
+        "вчера"
+      ],
+      "partOfSpeech": "adverb",
+      "level": "A1",
+      "category": "time",
+      "priority": 253,
+      "example": "It was cold yesterday.",
+      "exampleTranslation": "Вчера было холодно.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "It was cold _____.",
+        "acceptedAnswers": [
+          "yesterday"
+        ]
+      }
+    },
+    {
+      "id": "morning_noun_01",
+      "word": "morning",
+      "translation": "утро",
+      "acceptedEnglish": [
+        "morning"
+      ],
+      "acceptedRussian": [
+        "утро"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 254,
+      "example": "I drink tea in the morning.",
+      "exampleTranslation": "Утром я пью чай.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I drink tea in the _____.",
+        "acceptedAnswers": [
+          "morning"
+        ]
+      }
+    },
+    {
+      "id": "afternoon_noun_01",
+      "word": "afternoon",
+      "translation": "время после полудня",
+      "acceptedEnglish": [
+        "afternoon"
+      ],
+      "acceptedRussian": [
+        "время после полудня",
+        "после полудня"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 255,
+      "example": "We play in the park in the afternoon.",
+      "exampleTranslation": "После полудня мы играем в парке.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We play in the park in the _____.",
+        "acceptedAnswers": [
+          "afternoon"
+        ]
+      }
+    },
+    {
+      "id": "evening_noun_01",
+      "word": "evening",
+      "translation": "вечер",
+      "acceptedEnglish": [
+        "evening"
+      ],
+      "acceptedRussian": [
+        "вечер"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 256,
+      "example": "We read in the evening.",
+      "exampleTranslation": "Вечером мы читаем.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We read in the _____.",
+        "acceptedAnswers": [
+          "evening"
+        ]
+      }
+    },
+    {
+      "id": "night_noun_01",
+      "word": "night",
+      "translation": "ночь",
+      "acceptedEnglish": [
+        "night"
+      ],
+      "acceptedRussian": [
+        "ночь"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 257,
+      "example": "The stars shine at night.",
+      "exampleTranslation": "Ночью светят звёзды.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The stars shine at _____.",
+        "acceptedAnswers": [
+          "night"
+        ]
+      }
+    },
+    {
+      "id": "week_noun_01",
+      "word": "week",
+      "translation": "неделя",
+      "acceptedEnglish": [
+        "week"
+      ],
+      "acceptedRussian": [
+        "неделя"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 258,
+      "example": "I go swimming once a week.",
+      "exampleTranslation": "Я хожу плавать раз в неделю.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I go swimming once a _____.",
+        "acceptedAnswers": [
+          "week"
+        ]
+      }
+    },
+    {
+      "id": "month_noun_01",
+      "word": "month",
+      "translation": "месяц",
+      "acceptedEnglish": [
+        "month"
+      ],
+      "acceptedRussian": [
+        "месяц"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 259,
+      "example": "We visit our friends every month.",
+      "exampleTranslation": "Мы навещаем друзей каждый месяц.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We visit our friends every _____.",
+        "acceptedAnswers": [
+          "month"
+        ]
+      }
+    },
+    {
+      "id": "year_noun_01",
+      "word": "year",
+      "translation": "год",
+      "acceptedEnglish": [
+        "year"
+      ],
+      "acceptedRussian": [
+        "год"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 260,
+      "example": "There are twelve months in a year.",
+      "exampleTranslation": "В году двенадцать месяцев.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are twelve months in a _____.",
+        "acceptedAnswers": [
+          "year"
+        ]
+      }
+    },
+    {
+      "id": "hour_noun_01",
+      "word": "hour",
+      "translation": "час",
+      "acceptedEnglish": [
+        "hour"
+      ],
+      "acceptedRussian": [
+        "час"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 261,
+      "example": "The journey takes one hour.",
+      "exampleTranslation": "Поездка занимает один час.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The journey takes one _____.",
+        "acceptedAnswers": [
+          "hour"
+        ]
+      }
+    },
+    {
+      "id": "minute_noun_01",
+      "word": "minute",
+      "translation": "минута",
+      "acceptedEnglish": [
+        "minute"
+      ],
+      "acceptedRussian": [
+        "минута"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 262,
+      "example": "Please wait one minute.",
+      "exampleTranslation": "Пожалуйста, подождите одну минуту.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please wait one _____.",
+        "acceptedAnswers": [
+          "minute"
+        ]
+      }
+    },
+    {
+      "id": "monday_noun_01",
+      "word": "Monday",
+      "translation": "понедельник",
+      "acceptedEnglish": [
+        "Monday"
+      ],
+      "acceptedRussian": [
+        "понедельник"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 263,
+      "example": "Our first lesson is on Monday.",
+      "exampleTranslation": "Наш первый урок в понедельник.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Our first lesson is on _____.",
+        "acceptedAnswers": [
+          "Monday"
+        ]
+      }
+    },
+    {
+      "id": "friday_noun_01",
+      "word": "Friday",
+      "translation": "пятница",
+      "acceptedEnglish": [
+        "Friday"
+      ],
+      "acceptedRussian": [
+        "пятница"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 264,
+      "example": "We go home early on Friday.",
+      "exampleTranslation": "В пятницу мы идём домой рано.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We go home early on _____.",
+        "acceptedAnswers": [
+          "Friday"
+        ]
+      }
+    },
+    {
+      "id": "sunday_noun_01",
+      "word": "Sunday",
+      "translation": "воскресенье",
+      "acceptedEnglish": [
+        "Sunday"
+      ],
+      "acceptedRussian": [
+        "воскресенье"
+      ],
+      "partOfSpeech": "noun",
+      "level": "A1",
+      "category": "time",
+      "priority": 265,
+      "example": "We visit our family on Sunday.",
+      "exampleTranslation": "В воскресенье мы навещаем родных.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We visit our family on _____.",
+        "acceptedAnswers": [
+          "Sunday"
+        ]
+      }
+    },
+    {
+      "id": "one_numeral_01",
+      "word": "one",
+      "translation": "один",
+      "acceptedEnglish": [
+        "one"
+      ],
+      "acceptedRussian": [
+        "один"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 266,
+      "example": "I have one brother.",
+      "exampleTranslation": "У меня один брат.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I have _____ brother.",
+        "acceptedAnswers": [
+          "one"
+        ]
+      }
+    },
+    {
+      "id": "two_numeral_01",
+      "word": "two",
+      "translation": "два",
+      "acceptedEnglish": [
+        "two"
+      ],
+      "acceptedRussian": [
+        "два"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 267,
+      "example": "There are two chairs in the room.",
+      "exampleTranslation": "В комнате два стула.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are _____ chairs in the room.",
+        "acceptedAnswers": [
+          "two"
+        ]
+      }
+    },
+    {
+      "id": "three_numeral_01",
+      "word": "three",
+      "translation": "три",
+      "acceptedEnglish": [
+        "three"
+      ],
+      "acceptedRussian": [
+        "три"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 268,
+      "example": "I need three eggs.",
+      "exampleTranslation": "Мне нужны три яйца.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I need _____ eggs.",
+        "acceptedAnswers": [
+          "three"
+        ]
+      }
+    },
+    {
+      "id": "four_numeral_01",
+      "word": "four",
+      "translation": "четыре",
+      "acceptedEnglish": [
+        "four"
+      ],
+      "acceptedRussian": [
+        "четыре"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 269,
+      "example": "This table has four legs.",
+      "exampleTranslation": "У этого стола четыре ножки.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "This table has _____ legs.",
+        "acceptedAnswers": [
+          "four"
+        ]
+      }
+    },
+    {
+      "id": "five_numeral_01",
+      "word": "five",
+      "translation": "пять",
+      "acceptedEnglish": [
+        "five"
+      ],
+      "acceptedRussian": [
+        "пять"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 270,
+      "example": "We have five lessons today.",
+      "exampleTranslation": "Сегодня у нас пять уроков.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We have _____ lessons today.",
+        "acceptedAnswers": [
+          "five"
+        ]
+      }
+    },
+    {
+      "id": "six_numeral_01",
+      "word": "six",
+      "translation": "шесть",
+      "acceptedEnglish": [
+        "six"
+      ],
+      "acceptedRussian": [
+        "шесть"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 271,
+      "example": "There are six people in our group.",
+      "exampleTranslation": "В нашей группе шесть человек.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are _____ people in our group.",
+        "acceptedAnswers": [
+          "six"
+        ]
+      }
+    },
+    {
+      "id": "seven_numeral_01",
+      "word": "seven",
+      "translation": "семь",
+      "acceptedEnglish": [
+        "seven"
+      ],
+      "acceptedRussian": [
+        "семь"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 272,
+      "example": "There are seven days in a week.",
+      "exampleTranslation": "В неделе семь дней.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are _____ days in a week.",
+        "acceptedAnswers": [
+          "seven"
+        ]
+      }
+    },
+    {
+      "id": "eight_numeral_01",
+      "word": "eight",
+      "translation": "восемь",
+      "acceptedEnglish": [
+        "eight"
+      ],
+      "acceptedRussian": [
+        "восемь"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 273,
+      "example": "The shop opens at eight.",
+      "exampleTranslation": "Магазин открывается в восемь.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "The shop opens at _____.",
+        "acceptedAnswers": [
+          "eight"
+        ]
+      }
+    },
+    {
+      "id": "nine_numeral_01",
+      "word": "nine",
+      "translation": "девять",
+      "acceptedEnglish": [
+        "nine"
+      ],
+      "acceptedRussian": [
+        "девять"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 274,
+      "example": "My sister is nine years old.",
+      "exampleTranslation": "Моей сестре девять лет.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "My sister is _____ years old.",
+        "acceptedAnswers": [
+          "nine"
+        ]
+      }
+    },
+    {
+      "id": "ten_numeral_01",
+      "word": "ten",
+      "translation": "десять",
+      "acceptedEnglish": [
+        "ten"
+      ],
+      "acceptedRussian": [
+        "десять"
+      ],
+      "partOfSpeech": "numeral",
+      "level": "A1",
+      "category": "numbers",
+      "priority": 275,
+      "example": "There are ten fingers on two hands.",
+      "exampleTranslation": "На двух руках десять пальцев.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "There are _____ fingers on two hands.",
+        "acceptedAnswers": [
+          "ten"
+        ]
+      }
+    },
+    {
+      "id": "good_morning_expression_01",
+      "word": "good morning",
+      "translation": "доброе утро",
+      "acceptedEnglish": [
+        "good morning"
+      ],
+      "acceptedRussian": [
+        "доброе утро"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 276,
+      "example": "I say good morning to my teacher.",
+      "exampleTranslation": "Я говорю учителю «доброе утро».",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I say _____ to my teacher.",
+        "acceptedAnswers": [
+          "good morning"
+        ]
+      }
+    },
+    {
+      "id": "good_evening_expression_01",
+      "word": "good evening",
+      "translation": "добрый вечер",
+      "acceptedEnglish": [
+        "good evening"
+      ],
+      "acceptedRussian": [
+        "добрый вечер"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 277,
+      "example": "She says good evening to her guests.",
+      "exampleTranslation": "Она говорит гостям «добрый вечер».",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "She says _____ to her guests.",
+        "acceptedAnswers": [
+          "good evening"
+        ]
+      }
+    },
+    {
+      "id": "good_night_expression_01",
+      "word": "good night",
+      "translation": "спокойной ночи",
+      "acceptedEnglish": [
+        "good night"
+      ],
+      "acceptedRussian": [
+        "спокойной ночи"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 278,
+      "example": "I say good night before I go to bed.",
+      "exampleTranslation": "Перед сном я говорю «спокойной ночи».",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I say _____ before I go to bed.",
+        "acceptedAnswers": [
+          "good night"
+        ]
+      }
+    },
+    {
+      "id": "goodbye_expression_01",
+      "word": "goodbye",
+      "translation": "до свидания",
+      "acceptedEnglish": [
+        "goodbye"
+      ],
+      "acceptedRussian": [
+        "до свидания",
+        "пока"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 279,
+      "example": "We say goodbye at the door.",
+      "exampleTranslation": "У двери мы говорим «до свидания».",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "We say _____ at the door.",
+        "acceptedAnswers": [
+          "goodbye"
+        ]
+      }
+    },
+    {
+      "id": "see_you_expression_01",
+      "word": "see you",
+      "translation": "увидимся",
+      "acceptedEnglish": [
+        "see you"
+      ],
+      "acceptedRussian": [
+        "увидимся"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 280,
+      "example": "See you tomorrow!",
+      "exampleTranslation": "Увидимся завтра!",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ tomorrow!",
+        "acceptedAnswers": [
+          "see you"
+        ]
+      }
+    },
+    {
+      "id": "excuse_me_expression_01",
+      "word": "excuse me",
+      "translation": "извините (обращение)",
+      "acceptedEnglish": [
+        "excuse me"
+      ],
+      "acceptedRussian": [
+        "извините (обращение)",
+        "извините",
+        "простите"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 281,
+      "example": "Excuse me, where is the bus stop?",
+      "exampleTranslation": "Извините, где автобусная остановка?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____, where is the bus stop?",
+        "acceptedAnswers": [
+          "excuse me"
+        ]
+      }
+    },
+    {
+      "id": "i_m_sorry_expression_01",
+      "word": "I'm sorry",
+      "translation": "мне жаль",
+      "acceptedEnglish": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "acceptedRussian": [
+        "мне жаль"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 282,
+      "example": "I'm sorry I am late.",
+      "exampleTranslation": "Мне жаль, что я опоздал.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ I am late.",
+        "acceptedAnswers": [
+          "I'm sorry",
+          "I am sorry"
+        ]
+      }
+    },
+    {
+      "id": "you_re_welcome_expression_01",
+      "word": "you're welcome",
+      "translation": "не за что",
+      "acceptedEnglish": [
+        "you're welcome",
+        "you are welcome"
+      ],
+      "acceptedRussian": [
+        "не за что"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 283,
+      "example": "When someone thanks me, I say you're welcome.",
+      "exampleTranslation": "Когда меня благодарят, я говорю «не за что».",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "When someone thanks me, I say _____.",
+        "acceptedAnswers": [
+          "you're welcome",
+          "you are welcome"
+        ]
+      }
+    },
+    {
+      "id": "how_are_you_expression_01",
+      "word": "how are you",
+      "translation": "как дела",
+      "acceptedEnglish": [
+        "how are you"
+      ],
+      "acceptedRussian": [
+        "как дела"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 284,
+      "example": "How are you today?",
+      "exampleTranslation": "Как у тебя сегодня дела?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ today?",
+        "acceptedAnswers": [
+          "how are you"
+        ]
+      }
+    },
+    {
+      "id": "i_m_fine_expression_01",
+      "word": "I'm fine",
+      "translation": "у меня всё хорошо",
+      "acceptedEnglish": [
+        "I'm fine",
+        "I am fine"
+      ],
+      "acceptedRussian": [
+        "у меня всё хорошо"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 285,
+      "example": "I'm fine, thank you.",
+      "exampleTranslation": "У меня всё хорошо, спасибо.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____, thank you.",
+        "acceptedAnswers": [
+          "I'm fine",
+          "I am fine"
+        ]
+      }
+    },
+    {
+      "id": "my_name_is_expression_01",
+      "word": "my name is",
+      "translation": "меня зовут",
+      "acceptedEnglish": [
+        "my name is"
+      ],
+      "acceptedRussian": [
+        "меня зовут"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 286,
+      "example": "My name is Anna.",
+      "exampleTranslation": "Меня зовут Анна.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ Anna.",
+        "acceptedAnswers": [
+          "my name is"
+        ]
+      }
+    },
+    {
+      "id": "nice_to_meet_you_expression_01",
+      "word": "nice to meet you",
+      "translation": "приятно познакомиться",
+      "acceptedEnglish": [
+        "nice to meet you"
+      ],
+      "acceptedRussian": [
+        "приятно познакомиться"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 287,
+      "example": "Nice to meet you, Anna.",
+      "exampleTranslation": "Приятно познакомиться, Анна.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____, Anna.",
+        "acceptedAnswers": [
+          "nice to meet you"
+        ]
+      }
+    },
+    {
+      "id": "how_much_is_it_expression_01",
+      "word": "how much is it",
+      "translation": "сколько это стоит",
+      "acceptedEnglish": [
+        "how much is it"
+      ],
+      "acceptedRussian": [
+        "сколько это стоит"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 288,
+      "example": "How much is it, please?",
+      "exampleTranslation": "Скажите, пожалуйста, сколько это стоит?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____, please?",
+        "acceptedAnswers": [
+          "how much is it"
+        ]
+      }
+    },
+    {
+      "id": "where_is_the_station_expression_01",
+      "word": "where is the station",
+      "translation": "где находится вокзал",
+      "acceptedEnglish": [
+        "where is the station",
+        "where's the station"
+      ],
+      "acceptedRussian": [
+        "где находится вокзал"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 289,
+      "example": "Excuse me, where is the station?",
+      "exampleTranslation": "Извините, где находится вокзал?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Excuse me, _____?",
+        "acceptedAnswers": [
+          "where is the station",
+          "where's the station"
+        ]
+      }
+    },
+    {
+      "id": "i_don_t_understand_expression_01",
+      "word": "I don't understand",
+      "translation": "я не понимаю",
+      "acceptedEnglish": [
+        "I don't understand",
+        "I do not understand"
+      ],
+      "acceptedRussian": [
+        "я не понимаю"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 290,
+      "example": "I don't understand this question.",
+      "exampleTranslation": "Я не понимаю этот вопрос.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ this question.",
+        "acceptedAnswers": [
+          "I don't understand",
+          "I do not understand"
+        ]
+      }
+    },
+    {
+      "id": "please_repeat_expression_01",
+      "word": "please repeat",
+      "translation": "повторите, пожалуйста",
+      "acceptedEnglish": [
+        "please repeat"
+      ],
+      "acceptedRussian": [
+        "повторите, пожалуйста"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 291,
+      "example": "Please repeat the word.",
+      "exampleTranslation": "Повторите, пожалуйста, слово.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ the word.",
+        "acceptedAnswers": [
+          "please repeat"
+        ]
+      }
+    },
+    {
+      "id": "speak_slowly_expression_01",
+      "word": "speak slowly",
+      "translation": "говорите медленно",
+      "acceptedEnglish": [
+        "speak slowly"
+      ],
+      "acceptedRussian": [
+        "говорите медленно"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 292,
+      "example": "Please speak slowly.",
+      "exampleTranslation": "Пожалуйста, говорите медленно.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "Please _____.",
+        "acceptedAnswers": [
+          "speak slowly"
+        ]
+      }
+    },
+    {
+      "id": "can_you_help_me_expression_01",
+      "word": "can you help me",
+      "translation": "вы можете мне помочь",
+      "acceptedEnglish": [
+        "can you help me"
+      ],
+      "acceptedRussian": [
+        "вы можете мне помочь",
+        "можете мне помочь"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 293,
+      "example": "Can you help me with this bag?",
+      "exampleTranslation": "Вы можете помочь мне с этой сумкой?",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ with this bag?",
+        "acceptedAnswers": [
+          "can you help me"
+        ]
+      }
+    },
+    {
+      "id": "i_d_like_expression_01",
+      "word": "I'd like",
+      "translation": "я бы хотел",
+      "acceptedEnglish": [
+        "I'd like",
+        "I would like"
+      ],
+      "acceptedRussian": [
+        "я бы хотел",
+        "я бы хотела"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 294,
+      "example": "I'd like a cup of tea, please.",
+      "exampleTranslation": "Я бы хотел чашку чая, пожалуйста.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ a cup of tea, please.",
+        "acceptedAnswers": [
+          "I'd like",
+          "I would like"
+        ]
+      }
+    },
+    {
+      "id": "a_cup_of_tea_expression_01",
+      "word": "a cup of tea",
+      "translation": "чашка чая",
+      "acceptedEnglish": [
+        "a cup of tea"
+      ],
+      "acceptedRussian": [
+        "чашка чая"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 295,
+      "example": "I would like a cup of tea.",
+      "exampleTranslation": "Я хотел бы чашку чая.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I would like _____.",
+        "acceptedAnswers": [
+          "a cup of tea"
+        ]
+      }
+    },
+    {
+      "id": "i_m_hungry_expression_01",
+      "word": "I'm hungry",
+      "translation": "я голоден",
+      "acceptedEnglish": [
+        "I'm hungry",
+        "I am hungry"
+      ],
+      "acceptedRussian": [
+        "я голоден",
+        "я голодна"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 296,
+      "example": "I'm hungry after school.",
+      "exampleTranslation": "После школы я голоден.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ after school.",
+        "acceptedAnswers": [
+          "I'm hungry",
+          "I am hungry"
+        ]
+      }
+    },
+    {
+      "id": "i_m_thirsty_expression_01",
+      "word": "I'm thirsty",
+      "translation": "я хочу пить",
+      "acceptedEnglish": [
+        "I'm thirsty",
+        "I am thirsty"
+      ],
+      "acceptedRussian": [
+        "я хочу пить"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 297,
+      "example": "I'm thirsty after the walk.",
+      "exampleTranslation": "После прогулки я хочу пить.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ after the walk.",
+        "acceptedAnswers": [
+          "I'm thirsty",
+          "I am thirsty"
+        ]
+      }
+    },
+    {
+      "id": "i_agree_expression_01",
+      "word": "I agree",
+      "translation": "я согласен",
+      "acceptedEnglish": [
+        "I agree"
+      ],
+      "acceptedRussian": [
+        "я согласен",
+        "я согласна"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 298,
+      "example": "I agree with you.",
+      "exampleTranslation": "Я согласен с тобой.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ with you.",
+        "acceptedAnswers": [
+          "I agree"
+        ]
+      }
+    },
+    {
+      "id": "no_problem_expression_01",
+      "word": "no problem",
+      "translation": "без проблем",
+      "acceptedEnglish": [
+        "no problem"
+      ],
+      "acceptedRussian": [
+        "без проблем"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 299,
+      "example": "I can help you, no problem.",
+      "exampleTranslation": "Я могу тебе помочь, без проблем.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "I can help you, _____.",
+        "acceptedAnswers": [
+          "no problem"
+        ]
+      }
+    },
+    {
+      "id": "take_care_expression_01",
+      "word": "take care",
+      "translation": "береги себя",
+      "acceptedEnglish": [
+        "take care"
+      ],
+      "acceptedRussian": [
+        "береги себя"
+      ],
+      "partOfSpeech": "expression",
+      "level": "A1",
+      "category": "phrases",
+      "priority": 300,
+      "example": "Take care and see you soon.",
+      "exampleTranslation": "Береги себя, до скорой встречи.",
+      "imageQuery": "",
+      "cloze": {
+        "sentence": "_____ and see you soon.",
+        "acceptedAnswers": [
+          "take care"
+        ]
+      }
+    }
+  ],
+  "contentVersion": 2
+}
