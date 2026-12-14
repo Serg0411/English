@@ -1,0 +1,17 @@
+{
+  "providedBy": "user",
+  "providedOn": "2026-12-14",
+  "assets": [
+    {
+      "file": "decor/puppy.png",
+      "originalName": "Спокойный щенок в зелёном скетче.png",
+      "changes": "None; displayed proportionally with CSS"
+    },
+    {
+      "file": "audio/word-change.mp3",
+      "originalName": "soundreality-pop-reverb-423718.mp3",
+      "changes": "None"
+    }
+  ],
+  "license": "User-provided assets for this application; no external license asserted"
+}
